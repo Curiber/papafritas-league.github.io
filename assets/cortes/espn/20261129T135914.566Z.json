@@ -1,0 +1,100 @@
+{
+  "leagueId": 732964684,
+  "seasonId": 2027,
+  "matchupPeriodId": 6,
+  "start": "2026-11-23",
+  "end": "2026-11-29",
+  "capturedAt": "2026-11-29T13:59:14.566Z",
+  "status": "partial",
+  "retrieval": "espn-fantasy-api",
+  "matchups": [
+    {
+      "teams": [
+        {
+          "espnId": 1,
+          "name": "Penalolen Shockers",
+          "score": [
+            7,
+            2,
+            0
+          ],
+          "stats": {
+            "fgp": 0.49029126,
+            "ftp": 0.74015748,
+            "tpm": 46,
+            "reb": 178,
+            "ast": 122,
+            "stl": 34,
+            "blk": 34,
+            "to": 51,
+            "pts": 544
+          }
+        },
+        {
+          "espnId": 3,
+          "name": "Mequetrefes",
+          "score": [
+            2,
+            7,
+            0
+          ],
+          "stats": {
+            "fgp": 0.44817927,
+            "ftp": 0.7962963,
+            "tpm": 40,
+            "reb": 142,
+            "ast": 86,
+            "stl": 20,
+            "blk": 14,
+            "to": 45,
+            "pts": 446
+          }
+        }
+      ]
+    },
+    {
+      "teams": [
+        {
+          "espnId": 2,
+          "name": "Cromwell Pilsens",
+          "score": [
+            2,
+            7,
+            0
+          ],
+          "stats": {
+            "fgp": 0.45308924,
+            "ftp": 0.84761905,
+            "tpm": 44,
+            "reb": 176,
+            "ast": 153,
+            "stl": 28,
+            "blk": 13,
+            "to": 64,
+            "pts": 529
+          }
+        },
+        {
+          "espnId": 4,
+          "name": "Los Hipopotamos Chuchetumare",
+          "score": [
+            7,
+            2,
+            0
+          ],
+          "stats": {
+            "fgp": 0.50251256,
+            "ftp": 0.75,
+            "tpm": 61,
+            "reb": 194,
+            "ast": 109,
+            "stl": 37,
+            "blk": 19,
+            "to": 55,
+            "pts": 545
+          }
+        }
+      ]
+    }
+  ]
+}
