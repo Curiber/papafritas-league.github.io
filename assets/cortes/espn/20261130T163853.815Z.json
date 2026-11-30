@@ -1,0 +1,101 @@
+{
+  "leagueId": 732964684,
+  "seasonId": 2027,
+  "matchupPeriodId": 6,
+  "start": "2026-11-23",
+  "end": "2026-11-29",
+  "capturedAt": "2026-11-30T16:38:53.815Z",
+  "status": "final",
+  "retrieval": "espn-fantasy-api",
+  "finalConfirmed": true,
+  "matchups": [
+    {
+      "teams": [
+        {
+          "espnId": 1,
+          "name": "Penalolen Shockers",
+          "score": [
+            7,
+            2,
+            0
+          ],
+          "stats": {
+            "fgp": 0.49450549,
+            "ftp": 0.74418605,
+            "tpm": 59,
+            "reb": 248,
+            "ast": 162,
+            "stl": 46,
+            "blk": 46,
+            "to": 76,
+            "pts": 727
+          }
+        },
+        {
+          "espnId": 3,
+          "name": "Mequetrefes",
+          "score": [
+            2,
+            7,
+            0
+          ],
+          "stats": {
+            "fgp": 0.45553145,
+            "ftp": 0.81884058,
+            "tpm": 54,
+            "reb": 171,
+            "ast": 111,
+            "stl": 35,
+            "blk": 20,
+            "to": 64,
+            "pts": 587
+          }
+        }
+      ]
+    },
+    {
+      "teams": [
+        {
+          "espnId": 2,
+          "name": "Cromwell Pilsens",
+          "score": [
+            2,
+            7,
+            0
+          ],
+          "stats": {
+            "fgp": 0.46358792,
+            "ftp": 0.82278481,
+            "tpm": 55,
+            "reb": 239,
+            "ast": 196,
+            "stl": 38,
+            "blk": 16,
+            "to": 89,
+            "pts": 707
+          }
+        },
+        {
+          "espnId": 4,
+          "name": "Los Hipopotamos Chuchetumare",
+          "score": [
+            7,
+            2,
+            0
+          ],
+          "stats": {
+            "fgp": 0.49056604,
+            "ftp": 0.77027027,
+            "tpm": 78,
+            "reb": 251,
+            "ast": 135,
+            "stl": 50,
+            "blk": 31,
+            "to": 74,
+            "pts": 712
+          }
+        }
+      ]
+    }
+  ]
+}
