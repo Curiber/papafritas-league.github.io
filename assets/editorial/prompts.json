@@ -51,5 +51,11 @@
     "tool": "image_gen (herramienta integrada)",
     "createdAt": "2026-11-23",
     "alt": "Teléfonos descolgados y fichas de jugadores sobre una mesa junto a una cancha de básquet."
+  },
+  "waivers-flagg-regreso-2026-12-09": {
+    "prompt": "Use case: illustration-story. Asset type: widescreen 16:9 editorial cover for Papafritas League, a Chilean fantasy basketball newspaper. Cooper Flagg is the unmistakable central protagonist, recognizable as the real athlete, seen chest-up walking onto a basketball court from an arena tunnel, holding a plain blue-and-orange practice jersey folded over one hand. Near the edge of the scene a clipboard with blank magnetic roster slots and a single discarded blue warmup garment quietly evoke his change from Shockers to Cromwell in fantasy waivers. The lower edge shows the curve of a basketball and the gleam of the hardwood. Sports-magazine ink and gouache with light print grain and realistic anatomy, serious portrait, dramatic overhead gym lighting, navy and burnt orange with restrained cream highlights. Center the face, jersey, and main action to survive a wide card crop. Editorial illustration of a fantasy transaction, no real-team marks, no text, no numbers, no logos, no watermarks.",
+    "tool": "image_gen (herramienta integrada)",
+    "createdAt": "2026-12-09",
+    "alt": "Ilustración de Cooper Flagg con una camiseta azul y naranja en el túnel de una cancha."
   }
 }

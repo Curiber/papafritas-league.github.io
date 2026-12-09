@@ -13578,6 +13578,361 @@ transactionReports: [
       }
     ],
     "highlightNote": "Stephen Curry encabeza la tanda. Bam Adebayo representa a Shockers y Cromwell aporta dos de los cambios destacados. Mequetrefes no registra altas en este reporte."
+  },
+  {
+    "id": "waivers-2026-11-16-a-12-07",
+    "from": "2026-11-16",
+    "date": "2026-12-07",
+    "sourceImage": "https://fantasy.espn.com/basketball/recentactivity?leagueId=732964684&endDate=20261209&page=1&seasonId=2027&startDate=20261110&teamId=-1&transactionType=-2&activityType=2",
+    "source": "Recent Activity de ESPN Fantasy, con transacciones del 10 de noviembre al 9 de diciembre. El registro muestra 19 altas por waivers y sus bajas asociadas en cuatro tandas. Las pujas ganadoras suman $36.",
+    "transactions": [
+      {
+        "id": "waiver-20261116-01",
+        "date": "2026-11-16",
+        "team": "shockers",
+        "type": "waiver",
+        "bid": 0,
+        "added": {
+          "name": "Daniss Jenkins",
+          "nbaLabel": "DET",
+          "position": "PG"
+        },
+        "dropped": {
+          "name": "Jonathan Kuminga",
+          "nbaLabel": "MIN",
+          "position": "PF"
+        }
+      },
+      {
+        "id": "waiver-20261116-02",
+        "date": "2026-11-16",
+        "team": "hipopotamos",
+        "type": "waiver",
+        "bid": 1,
+        "added": {
+          "name": "Saddiq Bey",
+          "nbaLabel": "NO",
+          "position": "SF"
+        },
+        "dropped": {
+          "name": "P.J. Washington",
+          "nbaLabel": "DAL",
+          "position": "PF"
+        }
+      },
+      {
+        "id": "waiver-20261116-03",
+        "date": "2026-11-16",
+        "team": "hipopotamos",
+        "type": "waiver",
+        "bid": 1,
+        "added": {
+          "name": "Jrue Holiday",
+          "nbaLabel": "POR",
+          "position": "PG"
+        },
+        "dropped": {
+          "name": "Kris Dunn",
+          "nbaLabel": "LAC",
+          "position": "PG"
+        }
+      },
+      {
+        "id": "waiver-20261116-04",
+        "date": "2026-11-16",
+        "team": "hipopotamos",
+        "type": "waiver",
+        "bid": 1,
+        "added": {
+          "name": "Anthony Davis",
+          "nbaLabel": "WSH",
+          "position": "C"
+        },
+        "dropped": {
+          "name": "Stephen Curry",
+          "nbaLabel": "GS",
+          "position": "PG"
+        }
+      },
+      {
+        "id": "waiver-20261116-05",
+        "date": "2026-11-16",
+        "team": "pilsens",
+        "type": "waiver",
+        "bid": 3,
+        "added": {
+          "name": "Wendell Carter Jr.",
+          "nbaLabel": "ORL",
+          "position": "C"
+        },
+        "dropped": {
+          "name": "Dillon Brooks",
+          "nbaLabel": "PHX",
+          "position": "SF"
+        }
+      },
+      {
+        "id": "waiver-20261116-06",
+        "date": "2026-11-16",
+        "team": "pilsens",
+        "type": "waiver",
+        "bid": 4,
+        "added": {
+          "name": "Darius Acuff Jr.",
+          "nbaLabel": "SAC",
+          "position": "PG"
+        },
+        "dropped": {
+          "name": "Caleb Wilson",
+          "nbaLabel": "CHI",
+          "position": "SF"
+        }
+      },
+      {
+        "id": "waiver-20261116-07",
+        "date": "2026-11-16",
+        "team": "shockers",
+        "type": "waiver",
+        "bid": 5,
+        "added": {
+          "name": "Jamal Murray",
+          "nbaLabel": "DEN",
+          "position": "PG"
+        },
+        "dropped": {
+          "name": "Cooper Flagg",
+          "nbaLabel": "DAL",
+          "position": "SF"
+        }
+      },
+      {
+        "id": "waiver-20261116-08",
+        "date": "2026-11-16",
+        "team": "pilsens",
+        "type": "waiver",
+        "bid": 5,
+        "added": {
+          "name": "Deni Avdija",
+          "nbaLabel": "POR",
+          "position": "SF"
+        },
+        "dropped": {
+          "name": "Domantas Sabonis",
+          "nbaLabel": "SAC",
+          "position": "C"
+        }
+      },
+      {
+        "id": "waiver-20261123-01",
+        "date": "2026-11-23",
+        "team": "shockers",
+        "type": "waiver",
+        "bid": 0,
+        "added": {
+          "name": "Ausar Thompson",
+          "nbaLabel": "DET",
+          "position": "SF"
+        },
+        "dropped": {
+          "name": "Yaxel Lendeborg",
+          "nbaLabel": "GS",
+          "position": "SF"
+        }
+      },
+      {
+        "id": "waiver-20261123-02",
+        "date": "2026-11-23",
+        "team": "hipopotamos",
+        "type": "waiver",
+        "bid": 1,
+        "added": {
+          "name": "VJ Edgecombe",
+          "nbaLabel": "PHI",
+          "position": "SG"
+        },
+        "dropped": {
+          "name": "Ajay Mitchell",
+          "nbaLabel": "OKC",
+          "position": "PG"
+        }
+      },
+      {
+        "id": "waiver-20261123-03",
+        "date": "2026-11-23",
+        "team": "hipopotamos",
+        "type": "waiver",
+        "bid": 1,
+        "added": {
+          "name": "Keyonte George",
+          "nbaLabel": "UTAH",
+          "position": "PG"
+        },
+        "dropped": {
+          "name": "Derrick White",
+          "nbaLabel": "BOS",
+          "position": "SG"
+        }
+      },
+      {
+        "id": "waiver-20261123-04",
+        "date": "2026-11-23",
+        "team": "pilsens",
+        "type": "waiver",
+        "bid": 2,
+        "added": {
+          "name": "Cedric Coward",
+          "nbaLabel": "MEM",
+          "position": "SF"
+        },
+        "dropped": {
+          "name": "Dylan Harper",
+          "nbaLabel": "SA",
+          "position": "PG"
+        }
+      },
+      {
+        "id": "waiver-20261123-05",
+        "date": "2026-11-23",
+        "team": "pilsens",
+        "type": "waiver",
+        "bid": 2,
+        "added": {
+          "name": "Moussa Diabate",
+          "nbaLabel": "CHA",
+          "position": "PF"
+        },
+        "dropped": {
+          "name": "Keldon Johnson",
+          "nbaLabel": "SA",
+          "position": "SF"
+        }
+      },
+      {
+        "id": "waiver-20261123-06",
+        "date": "2026-11-23",
+        "team": "pilsens",
+        "type": "waiver",
+        "bid": 5,
+        "added": {
+          "name": "Cooper Flagg",
+          "nbaLabel": "DAL",
+          "position": "SF"
+        },
+        "dropped": {
+          "name": "Deni Avdija",
+          "nbaLabel": "POR",
+          "position": "SF"
+        }
+      },
+      {
+        "id": "waiver-20261130-01",
+        "date": "2026-11-30",
+        "team": "pilsens",
+        "type": "waiver",
+        "bid": 1,
+        "added": {
+          "name": "P.J. Washington",
+          "nbaLabel": "DAL",
+          "position": "PF"
+        },
+        "dropped": {
+          "name": "Jaylen Wells",
+          "nbaLabel": "MEM",
+          "position": "SF"
+        }
+      },
+      {
+        "id": "waiver-20261130-02",
+        "date": "2026-11-30",
+        "team": "pilsens",
+        "type": "waiver",
+        "bid": 3,
+        "added": {
+          "name": "Dylan Harper",
+          "nbaLabel": "SA",
+          "position": "PG"
+        },
+        "dropped": {
+          "name": "Darius Acuff Jr.",
+          "nbaLabel": "SAC",
+          "position": "PG"
+        }
+      },
+      {
+        "id": "waiver-20261207-01",
+        "date": "2026-12-07",
+        "team": "shockers",
+        "type": "waiver",
+        "bid": 0,
+        "added": {
+          "name": "Jakob Poeltl",
+          "nbaLabel": "TOR",
+          "position": "C"
+        },
+        "dropped": {
+          "name": "Paul Reed",
+          "nbaLabel": "DET",
+          "position": "C"
+        }
+      },
+      {
+        "id": "waiver-20261207-02",
+        "date": "2026-12-07",
+        "team": "shockers",
+        "type": "waiver",
+        "bid": 0,
+        "added": {
+          "name": "Cam Spencer",
+          "nbaLabel": "MEM",
+          "position": "SG"
+        },
+        "dropped": {
+          "name": "Daniss Jenkins",
+          "nbaLabel": "DET",
+          "position": "PG"
+        }
+      },
+      {
+        "id": "waiver-20261207-03",
+        "date": "2026-12-07",
+        "team": "pilsens",
+        "type": "waiver",
+        "bid": 1,
+        "added": {
+          "name": "Jonathan Kuminga",
+          "nbaLabel": "MIN",
+          "position": "PF"
+        },
+        "dropped": {
+          "name": "Wendell Carter Jr.",
+          "nbaLabel": "ORL",
+          "position": "C"
+        }
+      }
+    ],
+    "highlights": [
+      {
+        "transactionId": "waiver-20261123-06",
+        "label": "El reencuentro",
+        "reason": "Cromwell pagó $5 y liberó a Deni Avdija. En su primer cruce ante el Pato, Flagg firmó 83 puntos, 23 asistencias y nueve robos."
+      },
+      {
+        "transactionId": "waiver-20261116-07",
+        "label": "Cambio de mando",
+        "reason": "Shockers pagó $5 y dejó a Flagg en waivers. El base ya había anotado 45 puntos al cierre de la semana de los clásicos."
+      },
+      {
+        "transactionId": "waiver-20261116-04",
+        "label": "El aro primero",
+        "reason": "Llegó a Hipopotamos por $1 en la plaza de Stephen Curry. Su cierre contra Mequetrefes dejó 40 rebotes y siete tapones."
+      },
+      {
+        "transactionId": "waiver-20261207-02",
+        "label": "El giro del mercado",
+        "reason": "Apuntado como posible refuerzo de Mequetrefes, acabó en Shockers por $0 el 7 de diciembre. Salió Daniss Jenkins."
+      }
+    ],
+    "highlightNote": "Las incorporaciones principales por su efecto en el plantel y por lo que ya aportaron en Papafritas."
   }
 ],
 
@@ -14007,6 +14362,56 @@ rosterSnapshots: [
       }
     ]
   },
+  {
+    "date": "2026-11-16",
+    "source": "Planteles reconstruidos al cierre de la tanda de waivers según el registro de ESPN Fantasy.",
+    "teams": [
+      {
+        "id": "shockers",
+        "roster": ["Shai Gilgeous-Alexander", "Scottie Barnes", "Jayson Tatum", "Bam Adebayo", "Jamal Murray", "Amen Thompson", "Yaxel Lendeborg", "Dyson Daniels", "Donovan Clingan", "Paul Reed", "Daniss Jenkins", "Fred VanVleet", "Collin Murray-Boyles"],
+        "leaders": [
+          "Shai Gilgeous-Alexander",
+          "Jayson Tatum",
+          "Jamal Murray"
+        ],
+        "strength": "Murray se suma a Gilgeous-Alexander y Tatum en la creación. Adebayo y Clingan son los referentes de la rotación interior.",
+        "challenge": "El equipo busca sostener el tiro exterior y aprovechar el aporte de su rotación defensiva."
+      },
+      {
+        "id": "pilsens",
+        "roster": ["Deni Avdija", "Dylan Harper", "Pascal Siakam", "Keldon Johnson", "Nikola Jokić", "Tyrese Maxey", "Franz Wagner", "Paul George", "Darius Acuff Jr.", "Davion Mitchell", "Jalen Johnson", "Jaylen Wells", "Wendell Carter Jr."],
+        "leaders": [
+          "Nikola Jokić",
+          "Tyrese Maxey",
+          "Franz Wagner"
+        ],
+        "strength": "Avdija y Acuff se incorporan a la creación que lideran Jokić y Wagner. Carter suma otra opción de rebote.",
+        "challenge": "Cromwell busca sostener su volumen de asistencias y ganar peso en la defensa del aro."
+      },
+      {
+        "id": "hipopotamos",
+        "roster": ["Cade Cunningham", "Derrick White", "Anthony Davis", "Jabari Smith Jr.", "Victor Wembanyama", "Ajay Mitchell", "Jaden McDaniels", "Devin Booker", "Christian Braun", "Ace Bailey", "Walker Kessler", "Jrue Holiday", "Saddiq Bey"],
+        "leaders": [
+          "Victor Wembanyama",
+          "Cade Cunningham",
+          "Devin Booker"
+        ],
+        "strength": "Davis se suma a Wembanyama y Kessler bajo el aro. Booker y Holiday ofrecen opciones de creación en el perímetro.",
+        "challenge": "La rotación busca sostener el control de posesiones y el volumen de asistencias."
+      },
+      {
+        "id": "pelafustanes",
+        "roster": ["Luka Dončić", "Donovan Mitchell", "Brandon Miller", "Giannis Antetokounmpo", "Alperen Sengun", "Payton Pritchard", "OG Anunoby", "Alex Sarr", "Matas Buzelis", "Bobby Portis", "Malik Monk", "Aaron Wiggins", "Jalen Smith"],
+        "leaders": [
+          "Luka Dončić",
+          "Donovan Mitchell",
+          "Giannis Antetokounmpo"
+        ],
+        "strength": "Dončić y Mitchell sostienen PTS, AST y 3PM, con Antetokounmpo y Sengun como apoyos interiores. Aaron Wiggins suma una opción exterior y Jalen Smith amplía la rotación de rebote, junto a Sarr y Portis.",
+        "challenge": "La mejora de la segunda línea debe acompañarse de control de pérdidas y mejores porcentajes. La salida de Klay Thompson obliga a redistribuir sus triples; no toda la anotación nueva sustituye el mismo perfil."
+      }
+    ]
+  },
 {
   "date": "2026-11-22",
   "source": "Planteles usados para reconstruir el cierre de la semana 5 con actas NBA. El conjunto reproduce las nueve categorías y coincide con las identidades consultadas en ESPN el 23 de noviembre. La fecha identifica el cierre deportivo.",
@@ -14113,112 +14518,206 @@ rosterSnapshots: [
     }
   ]
 },
-{
-  "date": "2026-11-23",
-  "source": "Planteles consultados en ESPN Fantasy el 23 de noviembre de 2026. Este corte muestra integrantes y no incluye el reporte de ofertas ni precios.",
-  "teams": [
-    {
-      "id": "shockers",
-      "roster": [
-        "Shai Gilgeous-Alexander",
-        "Jayson Tatum",
-        "Scottie Barnes",
-        "Amen Thompson",
-        "Dyson Daniels",
-        "Fred VanVleet",
-        "Paul Reed",
-        "Yaxel Lendeborg",
-        "Bam Adebayo",
-        "Donovan Clingan",
-        "Collin Murray-Boyles",
-        "Jamal Murray",
-        "Daniss Jenkins"
-      ],
-      "leaders": [
-        "Shai Gilgeous-Alexander",
-        "Jayson Tatum",
-        "Jamal Murray"
-      ],
-      "strength": "Murray comparte la creación con Gilgeous-Alexander y Tatum. Adebayo y Clingan sostienen el juego interior, con Daniels y Reed aportando defensa. Jenkins amplía la rotación del perímetro.",
-      "challenge": "Los triples quedaron por debajo de la producción rival en el clásico. El margen en libres fue mínimo y requiere sostener eficiencia y disponibilidad en la rotación."
-    },
-    {
-      "id": "pilsens",
-      "roster": [
-        "Nikola Jokić",
-        "Jalen Johnson",
-        "Dylan Harper",
-        "Jaylen Wells",
-        "Keldon Johnson",
-        "Franz Wagner",
-        "Tyrese Maxey",
-        "Paul George",
-        "Davion Mitchell",
-        "Pascal Siakam",
-        "Deni Avdija",
-        "Darius Acuff Jr.",
-        "Wendell Carter Jr."
-      ],
-      "leaders": [
-        "Nikola Jokić",
-        "Tyrese Maxey",
-        "Franz Wagner"
-      ],
-      "strength": "Jokić, Wagner y Davion Mitchell sostienen el pase. Avdija y Acuff amplían las opciones de creación, mientras Siakam y Carter suman recursos interiores.",
-      "challenge": "Harper figura descartado en el parte del lunes. Cromwell necesita sostener la defensa del aro sin perder el volumen de asistencias que le dio el clásico Santa María."
-    },
-    {
-      "id": "hipopotamos",
-      "roster": [
-        "Victor Wembanyama",
-        "Cade Cunningham",
-        "Derrick White",
-        "Jaden McDaniels",
-        "Walker Kessler",
-        "Ace Bailey",
-        "Christian Braun",
-        "Ajay Mitchell",
-        "Devin Booker",
-        "Jabari Smith Jr.",
-        "Anthony Davis",
-        "Jrue Holiday",
-        "Saddiq Bey"
-      ],
-      "leaders": [
-        "Victor Wembanyama",
-        "Cade Cunningham",
-        "Devin Booker"
-      ],
-      "strength": "Davis se suma a Wembanyama y Kessler cerca del aro. Cunningham y Booker lideran la creación exterior, con Holiday y Bey dando opciones de tiro y defensa.",
-      "challenge": "El clásico se perdió en libres por un margen mínimo. El estado de la espalda de Wembanyama requiere seguimiento para el inicio de semana, junto con el reparto de tiros y la eficiencia del perímetro."
-    },
-    {
-      "id": "pelafustanes",
-      "roster": [
-        "Luka Dončić",
-        "Donovan Mitchell",
-        "Brandon Miller",
-        "Giannis Antetokounmpo",
-        "Alperen Sengun",
-        "Payton Pritchard",
-        "OG Anunoby",
-        "Alex Sarr",
-        "Matas Buzelis",
-        "Bobby Portis",
-        "Malik Monk",
-        "Aaron Wiggins",
-        "Jalen Smith"
-      ],
-      "leaders": [
-        "Luka Dončić",
-        "Donovan Mitchell",
-        "Giannis Antetokounmpo"
-      ],
-      "strength": "Dončić y Mitchell sostienen PTS, AST y 3PM, con Antetokounmpo y Sengun como apoyos interiores. Aaron Wiggins suma una opción exterior y Jalen Smith amplía la rotación de rebote, junto a Sarr y Portis.",
-      "challenge": "La mejora de la segunda línea debe acompañarse de control de pérdidas y mejores porcentajes. La salida de Klay Thompson obliga a redistribuir sus triples; no toda la anotación nueva sustituye el mismo perfil."
-    }
-  ]
-}
+  {
+    "date": "2026-11-23",
+    "source": "Planteles reconstruidos al cierre de la tanda de waivers según el registro de ESPN Fantasy.",
+    "teams": [
+      {
+        "id": "shockers",
+        "roster": ["Shai Gilgeous-Alexander", "Scottie Barnes", "Jayson Tatum", "Bam Adebayo", "Jamal Murray", "Amen Thompson", "Ausar Thompson", "Dyson Daniels", "Donovan Clingan", "Paul Reed", "Daniss Jenkins", "Fred VanVleet", "Collin Murray-Boyles"],
+        "leaders": [
+          "Shai Gilgeous-Alexander",
+          "Jayson Tatum",
+          "Jamal Murray"
+        ],
+        "strength": "Murray, Gilgeous-Alexander y Tatum llevan la creación. Ausar Thompson y Dyson Daniels presionan en el perímetro, con Adebayo y Clingan en la pintura.",
+        "challenge": "El equipo busca sostener el tiro exterior y aprovechar el aporte de su rotación defensiva."
+      },
+      {
+        "id": "pilsens",
+        "roster": ["Cooper Flagg", "Cedric Coward", "Pascal Siakam", "Moussa Diabate", "Nikola Jokić", "Tyrese Maxey", "Franz Wagner", "Paul George", "Darius Acuff Jr.", "Davion Mitchell", "Jalen Johnson", "Jaylen Wells", "Wendell Carter Jr."],
+        "leaders": [
+          "Nikola Jokić",
+          "Cooper Flagg",
+          "Tyrese Maxey"
+        ],
+        "strength": "Flagg suma pase y defensa al eje de Jokić y Maxey. Coward y Diabate amplían las alternativas de la rotación.",
+        "challenge": "Cromwell busca sostener su volumen de asistencias y ganar peso en la defensa del aro."
+      },
+      {
+        "id": "hipopotamos",
+        "roster": ["Cade Cunningham", "Keyonte George", "Anthony Davis", "Jabari Smith Jr.", "Victor Wembanyama", "VJ Edgecombe", "Jaden McDaniels", "Devin Booker", "Christian Braun", "Ace Bailey", "Walker Kessler", "Jrue Holiday", "Saddiq Bey"],
+        "leaders": [
+          "Victor Wembanyama",
+          "Cade Cunningham",
+          "Devin Booker"
+        ],
+        "strength": "Wembanyama, Davis y Kessler anclan el rebote y los tapones. Keyonte George suma tiro de tres y Edgecombe reparte desde el perímetro.",
+        "challenge": "La rotación busca sostener el control de posesiones y el volumen de asistencias."
+      },
+      {
+        "id": "pelafustanes",
+        "roster": ["Luka Dončić", "Donovan Mitchell", "Brandon Miller", "Giannis Antetokounmpo", "Alperen Sengun", "Payton Pritchard", "OG Anunoby", "Alex Sarr", "Matas Buzelis", "Bobby Portis", "Malik Monk", "Aaron Wiggins", "Jalen Smith"],
+        "leaders": [
+          "Luka Dončić",
+          "Donovan Mitchell",
+          "Giannis Antetokounmpo"
+        ],
+        "strength": "Dončić y Mitchell sostienen PTS, AST y 3PM, con Antetokounmpo y Sengun como apoyos interiores. Aaron Wiggins suma una opción exterior y Jalen Smith amplía la rotación de rebote, junto a Sarr y Portis.",
+        "challenge": "La mejora de la segunda línea debe acompañarse de control de pérdidas y mejores porcentajes. La salida de Klay Thompson obliga a redistribuir sus triples; no toda la anotación nueva sustituye el mismo perfil."
+      }
+    ]
+  },
+  {
+    "date": "2026-11-30",
+    "source": "Planteles reconstruidos al cierre de la tanda de waivers según el registro de ESPN Fantasy.",
+    "teams": [
+      {
+        "id": "shockers",
+        "roster": ["Shai Gilgeous-Alexander", "Scottie Barnes", "Jayson Tatum", "Bam Adebayo", "Jamal Murray", "Amen Thompson", "Ausar Thompson", "Dyson Daniels", "Donovan Clingan", "Paul Reed", "Daniss Jenkins", "Fred VanVleet", "Collin Murray-Boyles"],
+        "leaders": [
+          "Shai Gilgeous-Alexander",
+          "Jayson Tatum",
+          "Jamal Murray"
+        ],
+        "strength": "Murray, Gilgeous-Alexander y Tatum llevan la creación. Ausar Thompson y Dyson Daniels presionan en el perímetro, con Adebayo y Clingan en la pintura.",
+        "challenge": "El equipo busca sostener el tiro exterior y aprovechar el aporte de su rotación defensiva."
+      },
+      {
+        "id": "pilsens",
+        "roster": ["Cooper Flagg", "Cedric Coward", "Pascal Siakam", "Moussa Diabate", "Nikola Jokić", "Tyrese Maxey", "Franz Wagner", "Paul George", "Dylan Harper", "Davion Mitchell", "Jalen Johnson", "P.J. Washington", "Wendell Carter Jr."],
+        "leaders": [
+          "Nikola Jokić",
+          "Cooper Flagg",
+          "Tyrese Maxey"
+        ],
+        "strength": "Flagg y Jokić sostienen la creación. Harper vuelve a la rotación exterior y Washington aporta otra opción de tiro.",
+        "challenge": "Cromwell busca sostener su volumen de asistencias y ganar peso en la defensa del aro."
+      },
+      {
+        "id": "hipopotamos",
+        "roster": ["Cade Cunningham", "Keyonte George", "Anthony Davis", "Jabari Smith Jr.", "Victor Wembanyama", "VJ Edgecombe", "Jaden McDaniels", "Devin Booker", "Christian Braun", "Ace Bailey", "Walker Kessler", "Jrue Holiday", "Saddiq Bey"],
+        "leaders": [
+          "Victor Wembanyama",
+          "Cade Cunningham",
+          "Devin Booker"
+        ],
+        "strength": "Wembanyama, Davis y Kessler anclan el rebote y los tapones. Keyonte George suma tiro de tres y Edgecombe reparte desde el perímetro.",
+        "challenge": "La rotación busca sostener el control de posesiones y el volumen de asistencias."
+      },
+      {
+        "id": "pelafustanes",
+        "roster": ["Luka Dončić", "Donovan Mitchell", "Brandon Miller", "Giannis Antetokounmpo", "Alperen Sengun", "Payton Pritchard", "OG Anunoby", "Alex Sarr", "Matas Buzelis", "Bobby Portis", "Malik Monk", "Aaron Wiggins", "Jalen Smith"],
+        "leaders": [
+          "Luka Dončić",
+          "Donovan Mitchell",
+          "Giannis Antetokounmpo"
+        ],
+        "strength": "Dončić y Mitchell sostienen PTS, AST y 3PM, con Antetokounmpo y Sengun como apoyos interiores. Aaron Wiggins suma una opción exterior y Jalen Smith amplía la rotación de rebote, junto a Sarr y Portis.",
+        "challenge": "La mejora de la segunda línea debe acompañarse de control de pérdidas y mejores porcentajes. La salida de Klay Thompson obliga a redistribuir sus triples; no toda la anotación nueva sustituye el mismo perfil."
+      }
+    ]
+  },
+  {
+    "date": "2026-12-07",
+    "source": "Planteles reconstruidos al cierre de la tanda de waivers según el registro de ESPN Fantasy.",
+    "teams": [
+      {
+        "id": "shockers",
+        "roster": ["Shai Gilgeous-Alexander", "Scottie Barnes", "Jayson Tatum", "Bam Adebayo", "Jamal Murray", "Amen Thompson", "Ausar Thompson", "Dyson Daniels", "Donovan Clingan", "Jakob Poeltl", "Cam Spencer", "Fred VanVleet", "Collin Murray-Boyles"],
+        "leaders": [
+          "Shai Gilgeous-Alexander",
+          "Jayson Tatum",
+          "Jamal Murray"
+        ],
+        "strength": "Murray, Gilgeous-Alexander y Tatum sostienen la creación. Ausar Thompson y Dyson Daniels presionan por fuera, con Adebayo, Clingan y Poeltl como opciones interiores.",
+        "challenge": "La rotación que ganó siete categorías ante Mequetrefes anotó solo 527 puntos frente a Cromwell. Spencer le da otra alternativa de pase para repartir esa carga."
+      },
+      {
+        "id": "pilsens",
+        "roster": ["Cooper Flagg", "Cedric Coward", "Pascal Siakam", "Moussa Diabate", "Nikola Jokić", "Tyrese Maxey", "Franz Wagner", "Paul George", "Dylan Harper", "Davion Mitchell", "Jalen Johnson", "P.J. Washington", "Jonathan Kuminga"],
+        "leaders": [
+          "Nikola Jokić",
+          "Cooper Flagg",
+          "Tyrese Maxey"
+        ],
+        "strength": "Flagg suma pase y defensa al eje de Jokić y Maxey. Coward y Washington amplían el tiro exterior, con Diabate y Kuminga como alternativas cerca del aro.",
+        "challenge": "Cromwell tenía ventaja en asistencias el domingo y terminó perdiendo esa categoría por una. Los 17 tapones frente a Shockers dejan margen para ganar presencia interior."
+      },
+      {
+        "id": "hipopotamos",
+        "roster": ["Cade Cunningham", "Keyonte George", "Anthony Davis", "Jabari Smith Jr.", "Victor Wembanyama", "VJ Edgecombe", "Jaden McDaniels", "Devin Booker", "Christian Braun", "Ace Bailey", "Walker Kessler", "Jrue Holiday", "Saddiq Bey"],
+        "leaders": [
+          "Victor Wembanyama",
+          "Cade Cunningham",
+          "Devin Booker"
+        ],
+        "strength": "Wembanyama, Davis y Kessler anclan el rebote y los tapones. George suma tiro de tres y Edgecombe distribuye desde el perímetro junto a los bases.",
+        "challenge": "Las 108 asistencias contra Mequetrefes quedaron por debajo de las 121 del rival. El equipo busca sostener la creación y cuidar pérdidas con su nueva rotación."
+      },
+      {
+        "id": "pelafustanes",
+        "roster": ["Luka Dončić", "Donovan Mitchell", "Brandon Miller", "Giannis Antetokounmpo", "Alperen Sengun", "Payton Pritchard", "OG Anunoby", "Alex Sarr", "Matas Buzelis", "Bobby Portis", "Malik Monk", "Aaron Wiggins", "Jalen Smith"],
+        "leaders": [
+          "Luka Dončić",
+          "Donovan Mitchell",
+          "Giannis Antetokounmpo"
+        ],
+        "strength": "Dončić, Mitchell y Sengun sostienen el volumen ofensivo. Jalen Smith y Aaron Wiggins le dieron 15 triples entre ambos en el empate frente al líder.",
+        "challenge": "Shockers ganó 248–171 en rebotes y 46–20 en tapones en la semana 6. El equipo necesita competir mejor cerca del aro mientras conserva su ventaja exterior."
+      }
+    ]
+  },
+  {
+    "date": "2026-12-09",
+    "source": "Planteles vigentes consultados en ESPN Fantasy el 9 de diciembre, contrastados con el registro de contrataciones.",
+    "teams": [
+      {
+        "id": "shockers",
+        "roster": ["Shai Gilgeous-Alexander", "Scottie Barnes", "Jayson Tatum", "Bam Adebayo", "Jamal Murray", "Amen Thompson", "Ausar Thompson", "Dyson Daniels", "Donovan Clingan", "Jakob Poeltl", "Cam Spencer", "Fred VanVleet", "Collin Murray-Boyles"],
+        "leaders": [
+          "Shai Gilgeous-Alexander",
+          "Jayson Tatum",
+          "Jamal Murray"
+        ],
+        "strength": "Murray, Gilgeous-Alexander y Tatum sostienen la creación. Ausar Thompson y Dyson Daniels presionan por fuera, con Adebayo, Clingan y Poeltl como opciones interiores.",
+        "challenge": "La rotación que ganó siete categorías ante Mequetrefes anotó solo 527 puntos frente a Cromwell. Spencer le da otra alternativa de pase para repartir esa carga."
+      },
+      {
+        "id": "pilsens",
+        "roster": ["Cooper Flagg", "Cedric Coward", "Pascal Siakam", "Moussa Diabate", "Nikola Jokić", "Tyrese Maxey", "Franz Wagner", "Paul George", "Dylan Harper", "Davion Mitchell", "Jalen Johnson", "P.J. Washington", "Jonathan Kuminga"],
+        "leaders": [
+          "Nikola Jokić",
+          "Cooper Flagg",
+          "Tyrese Maxey"
+        ],
+        "strength": "Flagg suma pase y defensa al eje de Jokić y Maxey. Coward y Washington amplían el tiro exterior, con Diabate y Kuminga como alternativas cerca del aro.",
+        "challenge": "Cromwell tenía ventaja en asistencias el domingo y terminó perdiendo esa categoría por una. Los 17 tapones frente a Shockers dejan margen para ganar presencia interior."
+      },
+      {
+        "id": "hipopotamos",
+        "roster": ["Cade Cunningham", "Keyonte George", "Anthony Davis", "Jabari Smith Jr.", "Victor Wembanyama", "VJ Edgecombe", "Jaden McDaniels", "Devin Booker", "Christian Braun", "Ace Bailey", "Walker Kessler", "Jrue Holiday", "Saddiq Bey"],
+        "leaders": [
+          "Victor Wembanyama",
+          "Cade Cunningham",
+          "Devin Booker"
+        ],
+        "strength": "Wembanyama, Davis y Kessler anclan el rebote y los tapones. George suma tiro de tres y Edgecombe distribuye desde el perímetro junto a los bases.",
+        "challenge": "Las 108 asistencias contra Mequetrefes quedaron por debajo de las 121 del rival. El equipo busca sostener la creación y cuidar pérdidas con su nueva rotación."
+      },
+      {
+        "id": "pelafustanes",
+        "roster": ["Luka Dončić", "Donovan Mitchell", "Brandon Miller", "Giannis Antetokounmpo", "Alperen Sengun", "Payton Pritchard", "OG Anunoby", "Alex Sarr", "Matas Buzelis", "Bobby Portis", "Malik Monk", "Aaron Wiggins", "Jalen Smith"],
+        "leaders": [
+          "Luka Dončić",
+          "Donovan Mitchell",
+          "Giannis Antetokounmpo"
+        ],
+        "strength": "Dončić, Mitchell y Sengun sostienen el volumen ofensivo. Jalen Smith y Aaron Wiggins le dieron 15 triples entre ambos en el empate frente al líder.",
+        "challenge": "Shockers ganó 248–171 en rebotes y 46–20 en tapones en la semana 6. El equipo necesita competir mejor cerca del aro mientras conserva su ventaja exterior."
+      }
+    ]
+  }
 ],
 
 /* Equipos actuales ------------------------------------------------------ */
@@ -14243,22 +14742,23 @@ teams: [
     ],
     "roster": [
       "Shai Gilgeous-Alexander",
-      "Jayson Tatum",
       "Scottie Barnes",
-      "Amen Thompson",
-      "Dyson Daniels",
-      "Fred VanVleet",
-      "Paul Reed",
-      "Yaxel Lendeborg",
+      "Jayson Tatum",
       "Bam Adebayo",
-      "Donovan Clingan",
-      "Collin Murray-Boyles",
       "Jamal Murray",
-      "Daniss Jenkins"
+      "Amen Thompson",
+      "Ausar Thompson",
+      "Dyson Daniels",
+      "Donovan Clingan",
+      "Jakob Poeltl",
+      "Cam Spencer",
+      "Fred VanVleet",
+      "Collin Murray-Boyles"
     ],
-    "strength": "Murray comparte la creación con Gilgeous-Alexander y Tatum. Adebayo y Clingan sostienen el juego interior, con Daniels y Reed aportando defensa. Jenkins amplía la rotación del perímetro.",
-    "challenge": "Los triples quedaron por debajo de la producción rival en el clásico. El margen en libres fue mínimo y requiere sostener eficiencia y disponibilidad en la rotación.",
-    "rosterUpdatedDate": "2026-11-23"
+    "strength": "Murray, Gilgeous-Alexander y Tatum sostienen la creación. Ausar Thompson y Dyson Daniels presionan por fuera, con Adebayo, Clingan y Poeltl como opciones interiores.",
+    "challenge": "La rotación que ganó siete categorías ante Mequetrefes anotó solo 527 puntos frente a Cromwell. Spencer le da otra alternativa de pase para repartir esa carga.",
+    "rosterUpdatedDate": "2026-12-09",
+    "rosterReportId": "waivers-2026-11-16-a-12-07"
   },
   {
     "id": "pilsens",
@@ -14275,27 +14775,28 @@ teams: [
     "logo": "./assets/cromwell-pilsens.webp",
     "leaders": [
       "Nikola Jokić",
-      "Tyrese Maxey",
-      "Franz Wagner"
+      "Cooper Flagg",
+      "Tyrese Maxey"
     ],
     "roster": [
-      "Nikola Jokić",
-      "Jalen Johnson",
-      "Dylan Harper",
-      "Jaylen Wells",
-      "Keldon Johnson",
-      "Franz Wagner",
-      "Tyrese Maxey",
-      "Paul George",
-      "Davion Mitchell",
+      "Cooper Flagg",
+      "Cedric Coward",
       "Pascal Siakam",
-      "Deni Avdija",
-      "Darius Acuff Jr.",
-      "Wendell Carter Jr."
+      "Moussa Diabate",
+      "Nikola Jokić",
+      "Tyrese Maxey",
+      "Franz Wagner",
+      "Paul George",
+      "Dylan Harper",
+      "Davion Mitchell",
+      "Jalen Johnson",
+      "P.J. Washington",
+      "Jonathan Kuminga"
     ],
-    "strength": "Jokić, Wagner y Davion Mitchell sostienen el pase. Avdija y Acuff amplían las opciones de creación, mientras Siakam y Carter suman recursos interiores.",
-    "challenge": "Harper figura descartado en el parte del lunes. Cromwell necesita sostener la defensa del aro sin perder el volumen de asistencias que le dio el clásico Santa María.",
-    "rosterUpdatedDate": "2026-11-23"
+    "strength": "Flagg suma pase y defensa al eje de Jokić y Maxey. Coward y Washington amplían el tiro exterior, con Diabate y Kuminga como alternativas cerca del aro.",
+    "challenge": "Cromwell tenía ventaja en asistencias el domingo y terminó perdiendo esa categoría por una. Los 17 tapones frente a Shockers dejan margen para ganar presencia interior.",
+    "rosterUpdatedDate": "2026-12-09",
+    "rosterReportId": "waivers-2026-11-16-a-12-07"
   },
   {
     "id": "hipopotamos",
@@ -14316,23 +14817,24 @@ teams: [
       "Devin Booker"
     ],
     "roster": [
-      "Victor Wembanyama",
       "Cade Cunningham",
-      "Derrick White",
-      "Jaden McDaniels",
-      "Walker Kessler",
-      "Ace Bailey",
-      "Christian Braun",
-      "Ajay Mitchell",
-      "Devin Booker",
-      "Jabari Smith Jr.",
+      "Keyonte George",
       "Anthony Davis",
+      "Jabari Smith Jr.",
+      "Victor Wembanyama",
+      "VJ Edgecombe",
+      "Jaden McDaniels",
+      "Devin Booker",
+      "Christian Braun",
+      "Ace Bailey",
+      "Walker Kessler",
       "Jrue Holiday",
       "Saddiq Bey"
     ],
-    "strength": "Davis se suma a Wembanyama y Kessler cerca del aro. Cunningham y Booker lideran la creación exterior, con Holiday y Bey dando opciones de tiro y defensa.",
-    "challenge": "El clásico se perdió en libres por un margen mínimo. El estado de la espalda de Wembanyama requiere seguimiento para el inicio de semana, junto con el reparto de tiros y la eficiencia del perímetro.",
-    "rosterUpdatedDate": "2026-11-23"
+    "strength": "Wembanyama, Davis y Kessler anclan el rebote y los tapones. George suma tiro de tres y Edgecombe distribuye desde el perímetro junto a los bases.",
+    "challenge": "Las 108 asistencias contra Mequetrefes quedaron por debajo de las 121 del rival. El equipo busca sostener la creación y cuidar pérdidas con su nueva rotación.",
+    "rosterUpdatedDate": "2026-12-09",
+    "rosterReportId": "waivers-2026-11-16-a-12-07"
   },
   {
     "id": "pelafustanes",
@@ -14367,10 +14869,9 @@ teams: [
       "Aaron Wiggins",
       "Jalen Smith"
     ],
-    "strength": "Dončić y Mitchell sostienen PTS, AST y 3PM, con Antetokounmpo y Sengun como apoyos interiores. Aaron Wiggins suma una opción exterior y Jalen Smith amplía la rotación de rebote, junto a Sarr y Portis.",
-    "challenge": "La mejora de la segunda línea debe acompañarse de control de pérdidas y mejores porcentajes. La salida de Klay Thompson obliga a redistribuir sus triples; no toda la anotación nueva sustituye el mismo perfil.",
-    "rosterUpdatedDate": "2026-10-26",
-    "rosterReportId": "waivers-2026-10-26"
+    "strength": "Dončić, Mitchell y Sengun sostienen el volumen ofensivo. Jalen Smith y Aaron Wiggins le dieron 15 triples entre ambos en el empate frente al líder.",
+    "challenge": "Shockers ganó 248–171 en rebotes y 46–20 en tapones en la semana 6. El equipo necesita competir mejor cerca del aro mientras conserva su ventaja exterior.",
+    "rosterUpdatedDate": "2026-12-09"
   }
 ],
 
@@ -15090,6 +15591,596 @@ draft: {
 
 /* Publicaciones ------------------------------------------------------------- */
 posts: [
+{
+  "id": "vuelve-papafritas-semana-8-clasicos",
+  "date": "2026-12-09",
+  "category": "Crónicas",
+  "readingMinutes": 2,
+  "title": "Vuelve la redacción y los clásicos ya tienen cuentas pendientes",
+  "excerpt": "Shockers mandaba 8–1 en el Clásico Familiar y Cromwell llevaba el 6–3 en Santa María al corte del miércoles. Papafritas vuelve con más crónicas, previas y cobertura de los fichajes.",
+  "teams": [
+    "shockers",
+    "hipopotamos",
+    "pilsens",
+    "pelafustanes"
+  ],
+  "sources": [
+    {
+      "title": "ESPN Fantasy · Totales oficiales de la semana 8",
+      "url": "./assets/cortes/espn/20261209T184341.488Z.json"
+    },
+    {
+      "title": "ESPN Fantasy · Marcador de la fecha",
+      "url": "https://fantasy.espn.com/basketball/league/scoreboard?leagueId=732964684"
+    }
+  ],
+  "fantasySnapshot": {
+    "week": 8,
+    "weekLabel": "Semana 8",
+    "start": "2026-12-07",
+    "end": "2026-12-13",
+    "updatedAt": "2026-12-09T18:43:41.488Z",
+    "sourceSnapshot": "./assets/cortes/espn/20261209T184341.488Z.json",
+    "matchups": [
+      {
+        "id": "w8-m1",
+        "teams": [
+          "shockers",
+          "hipopotamos"
+        ],
+        "status": "partial",
+        "stats": {
+          "shockers": {
+            "fgp": 0.5462963,
+            "ftp": 0.82352941,
+            "tpm": 11,
+            "reb": 48,
+            "ast": 25,
+            "stl": 11,
+            "blk": 6,
+            "to": 19,
+            "pts": 157
+          },
+          "hipopotamos": {
+            "fgp": 0.41935484,
+            "ftp": 0.76923077,
+            "tpm": 6,
+            "reb": 17,
+            "ast": 5,
+            "stl": 0,
+            "blk": 3,
+            "to": 5,
+            "pts": 42
+          }
+        },
+        "updatedAt": "2026-12-09T18:43:41.488Z",
+        "sourceMode": "espn",
+        "source": "Totales semanales oficiales de ESPN Fantasy, obtenidos mediante su API de lectura.",
+        "sourceUrl": "https://fantasy.espn.com/basketball/boxscore?leagueId=732964684&matchupPeriodId=8&seasonId=2027&teamId=1",
+        "sourceSnapshot": "./assets/cortes/espn/20261209T184341.488Z.json"
+      },
+      {
+        "id": "w8-m2",
+        "teams": [
+          "pelafustanes",
+          "pilsens"
+        ],
+        "status": "partial",
+        "stats": {
+          "pelafustanes": {
+            "fgp": 0.34285714,
+            "ftp": 1,
+            "tpm": 5,
+            "reb": 19,
+            "ast": 6,
+            "stl": 2,
+            "blk": 3,
+            "to": 10,
+            "pts": 39
+          },
+          "pilsens": {
+            "fgp": 0.3902439,
+            "ftp": 0.8,
+            "tpm": 9,
+            "reb": 35,
+            "ast": 25,
+            "stl": 7,
+            "blk": 2,
+            "to": 17,
+            "pts": 97
+          }
+        },
+        "updatedAt": "2026-12-09T18:43:41.488Z",
+        "sourceMode": "espn",
+        "source": "Totales semanales oficiales de ESPN Fantasy, obtenidos mediante su API de lectura.",
+        "sourceUrl": "https://fantasy.espn.com/basketball/boxscore?leagueId=732964684&matchupPeriodId=8&seasonId=2027&teamId=3",
+        "sourceSnapshot": "./assets/cortes/espn/20261209T184341.488Z.json"
+      }
+    ]
+  },
+  "source": "Corte oficial de ESPN Fantasy del miércoles 9 de diciembre, a las 15:43 de Chile. La semana 8 se juega del 7 al 13 de diciembre.",
+  "body": [
+    [
+      "p",
+      "La humilde página de Papafritas retoma la cobertura y se encuentra con el Pato instalado en la cabecera. Al corte del miércoles, Shockers mandaba 8–1 sobre Hipopotamos en el Clásico Familiar. Cromwell tenía un 6–3 a favor ante Mequetrefes en Santa María. Tobi pidió abrir la redacción igual. El Pato ofreció encargarse personalmente del titular. La propuesta pasó a comisión."
+    ],
+    [
+      "h2",
+      "El Pato toma la delantera en el Clásico Familiar"
+    ],
+    [
+      "matchup-cut",
+      "w8-m1"
+    ],
+    [
+      "p",
+      "Shockers sacó ventaja en puntos, 157–42, y en robos, 11–0. Hipopotamos llevaba cinco pérdidas contra 19 y tiene margen para disputar tapones, donde apenas cede por tres. El líder llega con 36 categorías ganadas frente a las 31 del Pato. El domingo pasado ya vio cómo un empate en pérdidas le quitó la victoria. Esa columna merece atención desde el primer día."
+    ],
+    [
+      "h2",
+      "El Chino todavía tiene con qué discutir Santa María"
+    ],
+    [
+      "matchup-cut",
+      "w8-m2"
+    ],
+    [
+      "p",
+      "Cromwell se adelantó 25–6 en asistencias y 97–39 en puntos. Mequetrefes lideraba en libres, tapones y pérdidas, tres categorías que le dan una vía para acercarse. El Rubio quiso llevar el acta a la próxima junta. El Chino le pidió espacio al pie de la página para firmar el domingo."
+    ],
+    [
+      "h2",
+      "La redacción vuelve a cubrir la liga de cerca"
+    ],
+    [
+      "p",
+      "Desde hoy habrá más actividad en Papafritas. Volvemos con crónicas tras los cierres del domingo, previas de los nuevos cruces y notas de mercado cuando ESPN confirme incorporaciones. También habrá espacio para los parciales cuando una categoría cambie el partido. Quedaron dos fechas por contar y un mes de contrataciones por poner al día. La primera orden de la mesa fue dejar los titulares abiertos hasta la última posesión."
+    ],
+    [
+      "sources",
+      [
+        0,
+        1
+      ]
+    ]
+  ]
+},
+{
+  "id": "cierre-semana-7-flagg-y-empate-del-chino",
+  "date": "2026-12-09",
+  "category": "Crónicas",
+  "readingMinutes": 4,
+  "title": "Flagg le ganó al Pato y el Chino se llevó un empate de la casa del líder",
+  "excerpt": "Cromwell ganó 5–4 con 83 puntos de su nuevo fichaje y 23 libres sin falla de Maxey. Hipopotamos y Mequetrefes cerraron 4–4–1 con 59 pérdidas por lado.",
+  "teams": [
+    "pilsens",
+    "shockers",
+    "pelafustanes",
+    "hipopotamos"
+  ],
+  "sources": [
+    {
+      "title": "ESPN Fantasy · Totales oficiales de la semana 7",
+      "url": "./assets/cortes/espn/20261207T164307.346Z.json"
+    },
+    {
+      "title": "ESPN Fantasy · Parcial del domingo 6",
+      "url": "./assets/cortes/espn/20261206T141325.464Z.json"
+    },
+    {
+      "title": "ESPN Fantasy · Acta de Shockers y Cromwell",
+      "url": "https://fantasy.espn.com/basketball/boxscore?leagueId=732964684&matchupPeriodId=7&scoringPeriodId=48&seasonId=2027&teamId=1&view=matchup"
+    },
+    {
+      "title": "ESPN Fantasy · Acta de Hipopotamos y Mequetrefes",
+      "url": "https://fantasy.espn.com/basketball/boxscore?leagueId=732964684&matchupPeriodId=7&scoringPeriodId=48&seasonId=2027&teamId=4&view=matchup"
+    }
+  ],
+  "fantasySnapshot": {
+    "week": 7,
+    "weekLabel": "Semana 7",
+    "start": "2026-11-30",
+    "end": "2026-12-06",
+    "updatedAt": "2026-12-07T16:43:07.346Z",
+    "sourceSnapshot": "./assets/cortes/espn/20261207T164307.346Z.json",
+    "matchups": [
+      {
+        "id": "w7-m1",
+        "teams": [
+          "pilsens",
+          "shockers"
+        ],
+        "status": "final",
+        "stats": {
+          "pilsens": {
+            "fgp": 0.5251046,
+            "ftp": 0.87313433,
+            "tpm": 48,
+            "reb": 219,
+            "ast": 161,
+            "stl": 32,
+            "blk": 17,
+            "to": 79,
+            "pts": 667
+          },
+          "shockers": {
+            "fgp": 0.48148148,
+            "ftp": 0.76744186,
+            "tpm": 38,
+            "reb": 194,
+            "ast": 162,
+            "stl": 42,
+            "blk": 24,
+            "to": 50,
+            "pts": 527
+          }
+        },
+        "updatedAt": "2026-12-07T16:43:07.346Z",
+        "sourceMode": "espn",
+        "source": "Totales semanales oficiales de ESPN Fantasy, obtenidos mediante su API de lectura.",
+        "sourceUrl": "https://fantasy.espn.com/basketball/boxscore?leagueId=732964684&matchupPeriodId=7&seasonId=2027&teamId=2",
+        "sourceSnapshot": "./assets/cortes/espn/20261207T164307.346Z.json"
+      },
+      {
+        "id": "w7-m2",
+        "teams": [
+          "pelafustanes",
+          "hipopotamos"
+        ],
+        "status": "final",
+        "stats": {
+          "pelafustanes": {
+            "fgp": 0.48798077,
+            "ftp": 0.76033058,
+            "tpm": 56,
+            "reb": 166,
+            "ast": 121,
+            "stl": 26,
+            "blk": 17,
+            "to": 59,
+            "pts": 554
+          },
+          "hipopotamos": {
+            "fgp": 0.47277228,
+            "ftp": 0.86231884,
+            "tpm": 45,
+            "reb": 196,
+            "ast": 108,
+            "stl": 33,
+            "blk": 26,
+            "to": 59,
+            "pts": 546
+          }
+        },
+        "updatedAt": "2026-12-07T16:43:07.346Z",
+        "sourceMode": "espn",
+        "source": "Totales semanales oficiales de ESPN Fantasy, obtenidos mediante su API de lectura.",
+        "sourceUrl": "https://fantasy.espn.com/basketball/boxscore?leagueId=732964684&matchupPeriodId=7&seasonId=2027&teamId=3",
+        "sourceSnapshot": "./assets/cortes/espn/20261207T164307.346Z.json"
+      }
+    ]
+  },
+  "source": "Cierre de la semana 7, del 30 de noviembre al 6 de diciembre. Los totales individuales corresponden a las actuaciones que contabilizó ESPN Fantasy.",
+  "body": [
+    [
+      "p",
+      "Cooper Flagg puso 83 puntos en el primer cruce contra su antiguo equipo. Cromwell ganó 5–4 a Shockers y al Rubio le faltó tiempo para mandar a enmarcar la boleta de los $5. En la otra cancha, el Chino le sacó un empate al líder con ocho puntos de ventaja y una igualdad en pérdidas que dejó a los dos haciendo cuentas."
+    ],
+    [
+      "h2",
+      "Cromwell cobró en la línea y resistió la remontada"
+    ],
+    [
+      "matchup-cut",
+      "w7-m1"
+    ],
+    [
+      "p",
+      "Flagg acompañó su anotación con 23 asistencias, nueve robos y cinco tapones. Jokić sumó 44 rebotes y 26 asistencias, y Maxey convirtió sus 23 tiros libres. Cromwell ganó esa columna con 87,31% y cerró con 52,51% de campo. Pascal Siakam también hizo su parte para sostener el acierto, con 27 de 41 de cancha."
+    ],
+    [
+      "p",
+      "El Pato llegó al corte del domingo con 131 asistencias contra 142. Terminó arriba 162–161 en esa categoría y se quedó también con robos, tapones y pérdidas. Shai puso 87 puntos y 27 asistencias, mientras Clingan sumó seis tapones. Se acabaron los partidos con Cromwell arriba 667–527 en puntos y con las cinco columnas que necesitaba. El Rubio salió de la escuela de humildad por una noche y pidió que el diploma llevara la firma de Flagg."
+    ],
+    [
+      "h2",
+      "Mequetrefes encontró un empate donde ya le estaban cobrando la entrada"
+    ],
+    [
+      "matchup-cut",
+      "w7-m2"
+    ],
+    [
+      "p",
+      "Luka Dončić dio al Chino 98 puntos, 12 triples y 28 asistencias. Alperen Sengun agregó 81 puntos y 24 pases de gol. Jalen Smith, con ocho triples y 15 de 24 de campo, fue la sorpresa que ayudó a Mequetrefes a quedarse con el tiro exterior y el porcentaje de cancha. Ganó los puntos por 554–546 y las asistencias por 121–108."
+    ],
+    [
+      "p",
+      "Anthony Davis respondió con 76 puntos, 40 rebotes y siete tapones. Hipopotamos se quedó con los libres y las tres columnas de defensa y rebote. El domingo en la mañana llevaba cuatro pérdidas menos y un 5–4 a favor. Al final ambos acumulaban 59. El Chino pidió que le habilitaran el derecho a réplica en portada. El periodista de turno, que también dirige al líder, solo alcanzó a objetar el tamaño de la letra."
+    ],
+    [
+      "sources",
+      [
+        0,
+        1,
+        2,
+        3
+      ]
+    ]
+  ]
+},
+{
+  "id": "waivers-flagg-murray-davis-noviembre-diciembre",
+  "date": "2026-12-09",
+  "category": "Trades",
+  "readingMinutes": 5,
+  "title": "De $52 a $5, la vuelta de Flagg que agitó el mercado de Papafritas",
+  "excerpt": "El registro confirma 19 fichajes. Shockers cambió a Flagg por Murray, Cromwell fichó al alero una semana después e Hipopotamos entregó la plaza de Curry a Anthony Davis.",
+  "teams": [
+    "pilsens",
+    "shockers",
+    "hipopotamos",
+    "pelafustanes"
+  ],
+  "transactionReportId": "waivers-2026-11-16-a-12-07",
+  "image": {
+    "src": "./assets/editorial/waivers-flagg-regreso-2026-12-09.webp",
+    "small": "./assets/editorial/waivers-flagg-regreso-2026-12-09-640.webp",
+    "width": 1280,
+    "height": 720,
+    "alt": "Ilustración de Cooper Flagg con una camiseta azul y naranja en el túnel de una cancha.",
+    "caption": "Cooper Flagg, protagonista de los waivers de Papafritas. Ilustración editorial."
+  },
+  "sources": [
+    {
+      "title": "ESPN Fantasy · Registro de altas y bajas",
+      "url": "https://fantasy.espn.com/basketball/recentactivity?leagueId=732964684&endDate=20261209&page=1&seasonId=2027&startDate=20261110&teamId=-1&transactionType=-2&activityType=2"
+    },
+    {
+      "title": "ESPN Fantasy · Ofertas del 16 de noviembre",
+      "url": "https://fantasy.espn.com/basketball/league/offerreport?leagueId=732964684&seasonId=2027&waiverDate=1794859201722"
+    },
+    {
+      "title": "ESPN Fantasy · Ofertas del 23 de noviembre",
+      "url": "https://fantasy.espn.com/basketball/league/offerreport?leagueId=732964684&seasonId=2027&waiverDate=1795464002288"
+    },
+    {
+      "title": "ESPN Fantasy · Ofertas del 30 de noviembre",
+      "url": "https://fantasy.espn.com/basketball/league/offerreport?leagueId=732964684&seasonId=2027&waiverDate=1796068800633"
+    },
+    {
+      "title": "ESPN Fantasy · Ofertas del 7 de diciembre",
+      "url": "https://fantasy.espn.com/basketball/league/offerreport?leagueId=732964684&seasonId=2027&waiverDate=1796673601149"
+    },
+    {
+      "title": "Papafritas · La primera puja por Flagg",
+      "url": "#nota/waivers-2-noviembre-flagg-booker-vestuario"
+    },
+    {
+      "title": "ESPN Fantasy · Acta de Shockers y Cromwell",
+      "url": "https://fantasy.espn.com/basketball/boxscore?leagueId=732964684&matchupPeriodId=7&scoringPeriodId=48&seasonId=2027&teamId=1&view=matchup"
+    }
+  ],
+  "source": "Contrataciones confirmadas en Recent Activity de ESPN Fantasy entre el 10 de noviembre y el 9 de diciembre. Las pujas corresponden al presupuesto de waivers de la liga.",
+  "body": [
+    [
+      "p",
+      "El Pato pagó $52 por Cooper Flagg el 2 de noviembre. El 16, Shockers liberó su plaza para fichar a Jamal Murray por $5. Siete días después, el Rubio contrató a Flagg por esos mismos $5 y lo mandó a la cancha contra su exequipo en la semana 7. El alero hizo 83 puntos, 23 asistencias y nueve robos. Cromwell se quedó con el 5–4 y en Peñalolén alguien tuvo que cambiar de pestaña antes de que saliera la foto de la boleta."
+    ],
+    [
+      "transaction-highlights",
+      "waivers-2026-11-16-a-12-07"
+    ],
+    [
+      "h2",
+      "El Pato se queda con Murray y se adelanta por Spencer"
+    ],
+    [
+      "p",
+      "Murray ya había justificado parte de la operación con 45 puntos en el último día del Clásico Familiar de la semana 5. El Pato reforzó después la defensa con Ausar Thompson por $0. En la última tanda cambió a Paul Reed por Jakob Poeltl y a Daniss Jenkins por Cam Spencer, ambos sin gastar presupuesto. Spencer había aparecido en estas páginas como opción para el Chino. Cuando llegó al camarín de Shockers, le tenían preparada una silla y la planilla abierta en la pestaña de asistencias."
+    ],
+    [
+      "h2",
+      "Cromwell desarmó la bienvenida mientras Avdija todavía estaba ahí"
+    ],
+    [
+      "p",
+      "Deni Avdija entró por Domantas Sabonis el 16 de noviembre y cedió su plaza a Flagg el 23. En esa misma tanda llegaron Cedric Coward y Moussa Diabate por $2 cada uno. El 30, el Rubio fichó a P.J. Washington por $1 y recuperó a Dylan Harper por $3, una semana después de cortarlo. El 7 de diciembre, Jonathan Kuminga llegó por $1 y salió Wendell Carter Jr. La próxima bienvenida en Cromwell viene con cartel reversible."
+    ],
+    [
+      "h2",
+      "Tobi cambió el tiro de Curry por el aro de Davis"
+    ],
+    [
+      "p",
+      "Hipopotamos abrió la plaza de Stephen Curry para incorporar a Anthony Davis por $1. También sumó a Jrue Holiday y Saddiq Bey por $1 cada uno. El 23 regresó VJ Edgecombe y entró Keyonte George, los dos por $1. George ya aportó 14 triples en el 7–2 ante Cromwell. El círculo de Tobi pidió reconocer la compra como un título adicional. El comité de pádel le recordó que todavía estaba repartiendo las medallas del anterior."
+    ],
+    [
+      "p",
+      "Mequetrefes fue el único equipo sin altas en el registro de este tramo. El Chino se guardó el presupuesto y siguió apostando por su buen camarín. Después del empate con el líder se ganó el derecho a defenderlo otra semana. El utilero también aprovechó de avisar que, si buscan a Spencer, tendrá que ser por teléfono al Pato."
+    ],
+    [
+      "transaction-table",
+      "waivers-2026-11-16-a-12-07"
+    ],
+    [
+      "sources",
+      [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ]
+    ]
+  ]
+},
+{
+  "id": "cierre-semana-6-doble-siete-dos",
+  "date": "2026-12-09",
+  "category": "Crónicas",
+  "readingMinutes": 4,
+  "title": "Doble 7–2 y dos facturas pendientes en la semana de las revanchas",
+  "excerpt": "Barnes, Shai y Clingan empujaron la goleada de Shockers contra Mequetrefes. Wembanyama y Booker sumaron 210 puntos para Hipopotamos, que le ganó la anotación a Cromwell por solo cinco.",
+  "teams": [
+    "shockers",
+    "pelafustanes",
+    "hipopotamos",
+    "pilsens"
+  ],
+  "sources": [
+    {
+      "title": "ESPN Fantasy · Totales oficiales de la semana 6",
+      "url": "./assets/cortes/espn/20261130T163853.815Z.json"
+    },
+    {
+      "title": "ESPN Fantasy · Parcial del domingo 29",
+      "url": "./assets/cortes/espn/20261129T135914.566Z.json"
+    },
+    {
+      "title": "ESPN Fantasy · Acta de Shockers y Mequetrefes",
+      "url": "https://fantasy.espn.com/basketball/boxscore?leagueId=732964684&matchupPeriodId=6&scoringPeriodId=41&seasonId=2027&teamId=3&view=matchup"
+    },
+    {
+      "title": "ESPN Fantasy · Acta de Hipopotamos y Cromwell",
+      "url": "https://fantasy.espn.com/basketball/boxscore?leagueId=732964684&matchupPeriodId=6&scoringPeriodId=41&seasonId=2027&teamId=4&view=matchup"
+    }
+  ],
+  "fantasySnapshot": {
+    "week": 6,
+    "weekLabel": "Semana 6",
+    "start": "2026-11-23",
+    "end": "2026-11-29",
+    "updatedAt": "2026-11-30T16:38:53.815Z",
+    "sourceSnapshot": "./assets/cortes/espn/20261130T163853.815Z.json",
+    "matchups": [
+      {
+        "id": "w6-m1",
+        "teams": [
+          "shockers",
+          "pelafustanes"
+        ],
+        "status": "final",
+        "stats": {
+          "shockers": {
+            "fgp": 0.49450549,
+            "ftp": 0.74418605,
+            "tpm": 59,
+            "reb": 248,
+            "ast": 162,
+            "stl": 46,
+            "blk": 46,
+            "to": 76,
+            "pts": 727
+          },
+          "pelafustanes": {
+            "fgp": 0.45553145,
+            "ftp": 0.81884058,
+            "tpm": 54,
+            "reb": 171,
+            "ast": 111,
+            "stl": 35,
+            "blk": 20,
+            "to": 64,
+            "pts": 587
+          }
+        },
+        "updatedAt": "2026-11-30T16:38:53.815Z",
+        "sourceMode": "espn",
+        "source": "Totales semanales oficiales de ESPN Fantasy, obtenidos mediante su API de lectura.",
+        "sourceUrl": "https://fantasy.espn.com/basketball/boxscore?leagueId=732964684&matchupPeriodId=6&seasonId=2027&teamId=1",
+        "sourceSnapshot": "./assets/cortes/espn/20261130T163853.815Z.json"
+      },
+      {
+        "id": "w6-m2",
+        "teams": [
+          "pilsens",
+          "hipopotamos"
+        ],
+        "status": "final",
+        "stats": {
+          "pilsens": {
+            "fgp": 0.46358792,
+            "ftp": 0.82278481,
+            "tpm": 55,
+            "reb": 239,
+            "ast": 196,
+            "stl": 38,
+            "blk": 16,
+            "to": 89,
+            "pts": 707
+          },
+          "hipopotamos": {
+            "fgp": 0.49056604,
+            "ftp": 0.77027027,
+            "tpm": 78,
+            "reb": 251,
+            "ast": 135,
+            "stl": 50,
+            "blk": 31,
+            "to": 74,
+            "pts": 712
+          }
+        },
+        "updatedAt": "2026-11-30T16:38:53.815Z",
+        "sourceMode": "espn",
+        "source": "Totales semanales oficiales de ESPN Fantasy, obtenidos mediante su API de lectura.",
+        "sourceUrl": "https://fantasy.espn.com/basketball/boxscore?leagueId=732964684&matchupPeriodId=6&seasonId=2027&teamId=2",
+        "sourceSnapshot": "./assets/cortes/espn/20261130T163853.815Z.json"
+      }
+    ]
+  },
+  "source": "Cierre de la semana 6, del 23 al 29 de noviembre. Los totales individuales corresponden a las actuaciones que contabilizó ESPN Fantasy.",
+  "body": [
+    [
+      "p",
+      "La revancha duró lo que tardó Shockers en adueñarse de la pintura. El Pato venció 7–2 a Mequetrefes, con 46 tapones y 77 rebotes de ventaja. A Hipopotamos le alcanzó para otro 7–2, esta vez contra Cromwell. En ese cruce, el resultado quedó abultado por cinco puntos de diferencia que al Rubio le deben haber arruinado la noche."
+    ],
+    [
+      "h2",
+      "Barnes y Clingan devuelven el golpe al Chino"
+    ],
+    [
+      "matchup-cut",
+      "w6-m1"
+    ],
+    [
+      "p",
+      "El primer encuentro entre ambos se había resuelto por tres tapones a favor de Mequetrefes. Esta vez Donovan Clingan sumó 11 bloqueos y 51 rebotes, Scottie Barnes produjo 106 puntos y ocho tapones, y Shai Gilgeous-Alexander agregó 101 puntos y 20 asistencias. Shockers ganó los tapones 46–20, los rebotes 248–171 y la anotación 727–587. Ausar Thompson, recién incorporado por $0, también puso siete tapones."
+    ],
+    [
+      "p",
+      "Luka Dončić hizo 97 puntos y Giannis Antetokounmpo aportó 90 y 46 rebotes. Al Chino le quedaron los libres, con 81,88%, y el control de pérdidas, 64 contra 76. El Pato llevó la cuenta de los bloqueos a la reunión de camarín. El Chino pidió que el documento se archivara en la misma carpeta que el 5–4 anterior. Esta vez la carpeta necesitó un lomo más grueso."
+    ],
+    [
+      "h2",
+      "Wembanyama y Booker cierran el paso a Cromwell por cinco puntos"
+    ],
+    [
+      "matchup-cut",
+      "w6-m2"
+    ],
+    [
+      "p",
+      "Wembanyama hizo 109 puntos, bajó 42 rebotes y puso 11 tapones. Booker agregó 101 puntos y once triples. Keyonte George apareció con 14 triples en su primera semana con Hipopotamos. Al Rubio le quedó la anotación al alcance hasta el cierre, pero Hipopotamos terminó arriba 712–707. También aseguró triples, 78–55, y tapones, 31–16."
+    ],
+    [
+      "p",
+      "Cromwell repartió 196 asistencias y convirtió el 82,28% de sus libres. Esas fueron sus dos categorías. Su nuevo fichaje, Flagg, debutó con 58 puntos, 20 asistencias y cuatro tapones. El domingo ya corría la versión de que el Rubio pediría redondear el marcador. Tobi le ofreció redondear a la decena más cercana y se encontró con un empate a 710. Retiró la propuesta antes de que el Pato encontrara dónde anotarla."
+    ],
+    [
+      "sources",
+      [
+        0,
+        1,
+        2,
+        3
+      ]
+    ]
+  ]
+},
 {
   "id": "cierre-semana-5-clasicos-pato-rubio",
   "date": "2026-11-23",

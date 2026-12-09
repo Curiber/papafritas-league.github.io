@@ -171,7 +171,7 @@ function home() {
   return `<section class="hero" aria-label="Portada">${featured()}${story()}</section>
     ${section(`${esc(week.label)} · Cruces`, `${fmtShort(week.start)} – ${fmtShort(week.end)}`)}<div class="matches">${ms.map(matchCard).join('')}</div>
     <div class="columns"><section>${section('Tabla de posiciones', played() ? 'Temporada regular' : 'Sin cruces finalizados')}${standingsTable(true)}
-      ${section('Desde la redacción', '<a href="#noticias">Todas las notas</a>')}<div class="news-grid">${posts().slice(1, 3).map(news).join('')}</div></section>
+      ${section('Desde la redacción', '<a href="#noticias">Todas las notas</a>')}<div class="news-grid">${posts().slice(1, 4).map(news).join('')}</div></section>
       <aside>${section('Power ranking', esc(D.rankings[0].label))}${rankBox()}</aside></div>
     ${section('Las franquicias', 'Cuatro equipos · Temporada ' + esc(D.season))}<div class="team-grid">${D.teams.map(teamCard).join('')}</div>`;
 }
@@ -261,8 +261,16 @@ function transactionTable(id) {
   const report = D.transactionReports?.find(r => r.id === id);
   if (!report) return '';
   const featured = new Set(report.highlights.map(h => h.transactionId));
-  const moves = report.transactions.slice().sort((a,b) => b.bid-a.bid);
-  return `<h2>Todos los movimientos confirmados</h2><p class="note">Pujas ordenadas de mayor a menor. Las filas señaladas corresponden a las adquisiciones destacadas en el análisis.</p><div class="report-scroll" tabindex="0" role="region" aria-label="Altas y bajas por waivers"><table class="waiver-table"><caption>ESPN Fantasy · ${fmtDate(report.date)} · ${moves.length} incorporaciones</caption><thead><tr><th scope="col">Equipo</th><th scope="col">Alta</th><th scope="col">Baja</th><th scope="col">Puja</th></tr></thead><tbody>${moves.map(m => `<tr${featured.has(m.id) ? ' class="waiver-featured"' : ''}><td><a href="#equipo/${esc(m.team)}">${esc(team(m.team).name)}</a></td><th scope="row">${esc(m.added.name)}${featured.has(m.id) ? '<small class="waiver-tag">Destacada</small>' : ''}</th><td>${esc(m.dropped.name)}</td><td class="waiver-price">$${m.bid}</td></tr>`).join('')}</tbody><tfoot><tr><th scope="row" colspan="3">Suma de las pujas ganadoras</th><td class="waiver-price">$${moves.reduce((sum,m) => sum+m.bid,0)}</td></tr></tfoot></table></div><details class="player-report"><summary>Fuente y alcance de los movimientos</summary><p class="note">${esc(report.source)}</p><a class="link" href="${esc(report.sourceImage)}" target="_blank" rel="noopener noreferrer">Ver registro de ESPN Fantasy</a></details>`;
+  const hasDateRange = Boolean(report.from);
+  const period = hasDateRange ? `${fmtShort(report.from)} – ${fmtDate(report.date)}` : fmtDate(report.date);
+  const moves = report.transactions.slice().sort((a,b) => (b.date ?? '').localeCompare(a.date ?? '') || b.bid-a.bid);
+  const order = hasDateRange ? 'Tandas de más reciente a más antigua, por monto de puja.' : 'Pujas ordenadas de mayor a menor.';
+  return `<h2>Todos los movimientos confirmados</h2><p class="note">${order} Las filas señaladas corresponden a las adquisiciones destacadas en el análisis.</p>
+    <div class="report-scroll" tabindex="0" role="region" aria-label="Altas y bajas por waivers"><table class="waiver-table"><caption>ESPN Fantasy · ${period} · ${moves.length} incorporaciones</caption>
+    <thead><tr>${hasDateRange ? '<th scope="col">Fecha</th>' : ''}<th scope="col">Equipo</th><th scope="col">Alta</th><th scope="col">Baja</th><th scope="col">Puja</th></tr></thead>
+    <tbody>${moves.map(m => `<tr${featured.has(m.id) ? ' class="waiver-featured"' : ''}>${hasDateRange ? `<td><time datetime="${esc(m.date)}">${fmtShort(m.date)}</time></td>` : ''}<td><a href="#equipo/${esc(m.team)}">${esc(team(m.team).name)}</a></td><th scope="row">${esc(m.added.name)}${featured.has(m.id) ? '<small class="waiver-tag">Destacada</small>' : ''}</th><td>${esc(m.dropped.name)}</td><td class="waiver-price">$${m.bid}</td></tr>`).join('')}</tbody>
+    <tfoot><tr><th scope="row" colspan="${hasDateRange ? 4 : 3}">Suma de las pujas ganadoras</th><td class="waiver-price">$${moves.reduce((sum,m) => sum+m.bid,0)}</td></tr></tfoot></table></div>
+    <details class="player-report"><summary>Fuente y alcance de los movimientos</summary><p class="note">${esc(report.source)}</p><a class="link" href="${esc(report.sourceImage)}" target="_blank" rel="noopener noreferrer">Ver registro de ESPN Fantasy</a></details>`;
 }
 
 function offersTable(id) {
