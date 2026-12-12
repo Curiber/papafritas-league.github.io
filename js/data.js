@@ -15491,15 +15491,15 @@ schedule: [
             "ast": 54,
             "stl": 19,
             "blk": 14,
-            "to": 29,
+            "to": 30,
             "pts": 180
           }
         },
-        "updatedAt": "2026-12-11T21:44:50.578Z",
+        "updatedAt": "2026-12-12T20:28:48.907Z",
         "sourceMode": "espn",
         "source": "Totales semanales oficiales de ESPN Fantasy, obtenidos mediante su API de lectura.",
         "sourceUrl": "https://fantasy.espn.com/basketball/boxscore?leagueId=732964684&matchupPeriodId=8&seasonId=2027&teamId=1",
-        "sourceSnapshot": "./assets/cortes/espn/20261211T214450.578Z.json"
+        "sourceSnapshot": "./assets/cortes/espn/20261212T202848.907Z.json"
       },
       {
         "id": "w8-m2",
