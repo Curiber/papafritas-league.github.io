@@ -1,0 +1,100 @@
+{
+  "leagueId": 732964684,
+  "seasonId": 2027,
+  "matchupPeriodId": 8,
+  "start": "2026-12-07",
+  "end": "2026-12-13",
+  "capturedAt": "2026-12-13T19:45:38.254Z",
+  "status": "partial",
+  "retrieval": "espn-fantasy-api",
+  "matchups": [
+    {
+      "teams": [
+        {
+          "espnId": 1,
+          "name": "Penalolen Shockers",
+          "score": [
+            8,
+            0,
+            1
+          ],
+          "stats": {
+            "fgp": 0.50522648,
+            "ftp": 0.79761905,
+            "tpm": 31,
+            "reb": 160,
+            "ast": 89,
+            "stl": 30,
+            "blk": 18,
+            "to": 36,
+            "pts": 388
+          }
+        },
+        {
+          "espnId": 4,
+          "name": "Los Hipopotamos Chuchetumare",
+          "score": [
+            0,
+            8,
+            1
+          ],
+          "stats": {
+            "fgp": 0.44394619,
+            "ftp": 0.70149254,
+            "tpm": 28,
+            "reb": 101,
+            "ast": 78,
+            "stl": 28,
+            "blk": 18,
+            "to": 45,
+            "pts": 273
+          }
+        }
+      ]
+    },
+    {
+      "teams": [
+        {
+          "espnId": 3,
+          "name": "Mequetrefes",
+          "score": [
+            4,
+            5,
+            0
+          ],
+          "stats": {
+            "fgp": 0.47085202,
+            "ftp": 0.64285714,
+            "tpm": 38,
+            "reb": 111,
+            "ast": 56,
+            "stl": 10,
+            "blk": 19,
+            "to": 46,
+            "pts": 275
+          }
+        },
+        {
+          "espnId": 2,
+          "name": "Cromwell Pilsens",
+          "score": [
+            5,
+            4,
+            0
+          ],
+          "stats": {
+            "fgp": 0.46853147,
+            "ftp": 0.85046729,
+            "tpm": 32,
+            "reb": 120,
+            "ast": 103,
+            "stl": 25,
+            "blk": 13,
+            "to": 60,
+            "pts": 391
+          }
+        }
+      ]
+    }
+  ]
+}
