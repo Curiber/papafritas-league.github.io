@@ -300,7 +300,10 @@ test('el mercado respeta exclusiones, fuentes, tiers y la distinción entre prop
   assert.match(html,/No se registra ninguna alta, baja o trade/);
   assert.ok(p.sources.length>0);
   for (const [tag,indexes] of p.body) if(tag==='sources') for(const i of indexes) assert.ok(p.sources[i]?.url.startsWith('https://'));
-  for(const t of a.data.teams) {
+  // This analysis predates the first waivers. Check the rosters at the end of week 1.
+  const week=a.data.schedule.find(w=>w.week===1);
+  for(const {id} of a.data.teams) {
+    const t=a.run(`teamAt(${JSON.stringify(id)},${JSON.stringify(week.end)})`);
     assert.equal(t.roster.length,13);
     for(const tier of a.data.rules.tiers) assert.equal(t.roster.filter(name=>a.run(`playerTier(${JSON.stringify(name)})`)===tier.id).length,tier.limit);
   }
@@ -364,13 +367,16 @@ test('los movimientos reconstruyen sus cortes históricos y el último corte con
     const roster=Array.from(initial.teams.find(x=>x.id===t.id).roster);
     for(const r of reports){
       for(const move of r.transactions.filter(m=>m.team===t.id)){
-        const i=roster.indexOf(move.dropped.name);assert.notEqual(i,-1);
+        // A player moved to IR frees a spot without going on waivers.
+        assert.notEqual(Boolean(move.dropped),Boolean(move.ir));
+        const i=roster.indexOf(move.dropped?.name ?? move.ir);assert.notEqual(i,-1);
         roster[i]=move.added.name;
       }
       const snapshot=a.data.rosterSnapshots.find(s=>s.date===r.date);
       assert.deepEqual(roster,Array.from(snapshot.teams.find(x=>x.id===t.id).roster));
     }
     assert.deepEqual(Array.from(latestSnapshot.teams.find(x=>x.id===t.id).roster),Array.from(t.roster));
+    assert.equal(latestSnapshot.teams.find(x=>x.id===t.id).ir,t.ir);
     assert.equal(t.roster.length,13);
     const page=a.run(`teamPage(team(${JSON.stringify(t.id)}))`);
     for(const player of t.roster)assert.ok(page.includes(a.run(`esc(${JSON.stringify(player)})`)),player);
@@ -386,6 +392,41 @@ test('los movimientos reconstruyen sus cortes históricos y el último corte con
   assert.match(a.run('rankPage()'),/Brunson/);
   assert.doesNotMatch(a.run('rankPage()'),/Domantas Sabonis/);
   assert.doesNotMatch(a.run("matchupPage(matchupById('w1-m2'))"),/Domantas Sabonis/);
+});
+
+test('semana 8 conserva los clásicos al cierre y distingue las siete ofertas de las cuatro altas', () => {
+  const a=app();
+  const article=a.run("article(D.posts.find(p=>p.id==='cierre-semana-8-barnes-y-la-remontada-del-chino'))");
+  assert.match(article,/8–1/);
+  assert.match(article,/5–4/);
+  const report=a.data.transactionReports.find(r=>r.id==='waivers-2026-12-14');
+  assert.equal(report.offers.length,7);
+  assert.equal(report.transactions.length,4);
+  assert.equal(report.transactions.reduce((n,m)=>n+m.bid,0),10);
+  assert.deepEqual(Array.from(report.offers.filter(o=>o.result==='added'),o=>o.transactionId),Array.from(report.transactions,t=>t.id));
+  assert.equal(report.transactions[0].dropped,null);
+  assert.equal(report.transactions[0].ir,'Cade Cunningham');
+  const html=a.run("article(D.posts.find(p=>p.transactionReportId==='waivers-2026-12-14'))");
+  assert.match(html,/Sin baja\. Cade Cunningham en IR/);
+  assert.doesNotMatch(html,/Sale Cade Cunningham|undefined/);
+  const market=a.data.posts.find(p=>p.transactionReportId===report.id);
+  for(const src of [market.image.src,market.image.small]) {
+    assert.ok(html.includes(src));
+    assert.ok(fs.existsSync(path.join(root,src)));
+  }
+  const then=a.run("teamAt('hipopotamos','2026-12-13')");
+  assert.ok(then.roster.includes('Devin Booker') && then.roster.includes('Cade Cunningham') && !then.ir);
+  const next=a.run("teamAt('hipopotamos','2026-12-14')");
+  assert.equal(next.ir,'Cade Cunningham');
+  assert.ok(['Saddiq Bey','Zion Williamson','Stephen Curry','Daniss Jenkins'].every(n=>next.roster.includes(n)));
+  assert.ok(!next.roster.includes(next.ir));
+  const pilsens=a.run("teamAt('pilsens','2026-12-14')");
+  assert.ok(pilsens.roster.includes('Deni Avdija') && !pilsens.roster.includes('Tyrese Maxey'));
+  for (const t of [next,pilsens]) {
+    const counts=a.data.rules.tiers.map(tier=>t.roster.filter(name=>a.run(`playerTier(${JSON.stringify(name)})`)===tier.id).length);
+    assert.deepEqual(Array.from(counts),t===next?[1,2,3,3]:[1,3,2,3]);
+  }
+  assert.match(a.run('teamPage(teamAt("hipopotamos","2026-12-14"))'),/IR<\/td><td[^>]*>Cade Cunningham/);
 });
 
 test('la nueva noticia destaca el impacto deportivo y muestra los diez movimientos con su portada', () => {

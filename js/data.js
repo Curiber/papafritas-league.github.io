@@ -13933,6 +13933,185 @@ transactionReports: [
       }
     ],
     "highlightNote": "Las incorporaciones principales por su efecto en el plantel y por lo que ya aportaron en Papafritas."
+  },
+  {
+    "id": "waivers-2026-12-14",
+    "date": "2026-12-14",
+    "sourceImage": "https://fantasy.espn.com/basketball/league/offerreport?leagueId=732964684&seasonId=2027&waiverDate=20261214",
+    "source": "ESPN Fantasy procesó siete ofertas el lunes 14 de diciembre. Los Hipopótamos usaron la plaza disponible por la reserva de lesionados de Cade Cunningham. La llegada de Williamson no implicó una baja.",
+    "transactions": [
+      {
+        "id": "waiver-20261214-01",
+        "date": "2026-12-14",
+        "team": "hipopotamos",
+        "type": "waiver",
+        "bid": 3,
+        "added": {
+          "name": "Zion Williamson",
+          "nbaLabel": "NO",
+          "position": "PF"
+        },
+        "dropped": null,
+        "ir": "Cade Cunningham"
+      },
+      {
+        "id": "waiver-20261214-02",
+        "date": "2026-12-14",
+        "team": "hipopotamos",
+        "type": "waiver",
+        "bid": 3,
+        "added": {
+          "name": "Stephen Curry",
+          "nbaLabel": "GS",
+          "position": "PG"
+        },
+        "dropped": {
+          "name": "Devin Booker",
+          "nbaLabel": "PHX",
+          "position": "PG"
+        }
+      },
+      {
+        "id": "waiver-20261214-03",
+        "date": "2026-12-14",
+        "team": "pilsens",
+        "type": "waiver",
+        "bid": 2,
+        "added": {
+          "name": "Deni Avdija",
+          "nbaLabel": "POR",
+          "position": "SF"
+        },
+        "dropped": {
+          "name": "Tyrese Maxey",
+          "nbaLabel": "PHI",
+          "position": "PG"
+        }
+      },
+      {
+        "id": "waiver-20261214-04",
+        "date": "2026-12-14",
+        "team": "hipopotamos",
+        "type": "waiver",
+        "bid": 2,
+        "added": {
+          "name": "Daniss Jenkins",
+          "nbaLabel": "DET",
+          "position": "PG"
+        },
+        "dropped": {
+          "name": "Jrue Holiday",
+          "nbaLabel": "POR",
+          "position": "PG"
+        }
+      }
+    ],
+    "offers": [
+      {
+        "order": 1,
+        "team": "hipopotamos",
+        "claim": {
+          "name": "Zion Williamson",
+          "nbaLabel": "NO",
+          "position": "PF"
+        },
+        "bid": 3,
+        "result": "added",
+        "transactionId": "waiver-20261214-01"
+      },
+      {
+        "order": 2,
+        "team": "pilsens",
+        "claim": {
+          "name": "Zion Williamson",
+          "nbaLabel": "NO",
+          "position": "PF"
+        },
+        "bid": 1,
+        "result": "unsuccessful",
+        "reasonCode": "already-added",
+        "reason": "El jugador ya había sido incorporado por otro equipo."
+      },
+      {
+        "order": 3,
+        "team": "hipopotamos",
+        "claim": {
+          "name": "Stephen Curry",
+          "nbaLabel": "GS",
+          "position": "PG"
+        },
+        "bid": 3,
+        "result": "added",
+        "transactionId": "waiver-20261214-02"
+      },
+      {
+        "order": 4,
+        "team": "pilsens",
+        "claim": {
+          "name": "Deni Avdija",
+          "nbaLabel": "POR",
+          "position": "SF"
+        },
+        "bid": 2,
+        "result": "added",
+        "transactionId": "waiver-20261214-03"
+      },
+      {
+        "order": 5,
+        "team": "hipopotamos",
+        "claim": {
+          "name": "Daniss Jenkins",
+          "nbaLabel": "DET",
+          "position": "PG"
+        },
+        "bid": 2,
+        "result": "added",
+        "transactionId": "waiver-20261214-04"
+      },
+      {
+        "order": 6,
+        "team": "hipopotamos",
+        "claim": {
+          "name": "Darius Acuff Jr.",
+          "nbaLabel": "SAC",
+          "position": "PG"
+        },
+        "bid": 2,
+        "result": "unsuccessful",
+        "reasonCode": "acquisition-limit",
+        "reason": "La incorporación superaba el límite de tres altas de la semana."
+      },
+      {
+        "order": 7,
+        "team": "hipopotamos",
+        "claim": {
+          "name": "Isaiah Joe",
+          "nbaLabel": "DET",
+          "position": "SG"
+        },
+        "bid": 1,
+        "result": "unsuccessful",
+        "reasonCode": "acquisition-limit",
+        "reason": "La incorporación superaba el límite de tres altas de la semana."
+      }
+    ],
+    "highlights": [
+      {
+        "transactionId": "waiver-20261214-01",
+        "label": "La puja del lunes",
+        "reason": "Cromwell ofreció $1 por el ala-pívot de New Orleans. Los Hipopótamos triplicaron la oferta."
+      },
+      {
+        "transactionId": "waiver-20261214-02",
+        "label": "El regreso del tirador",
+        "reason": "Curry vuelve al equipo de Tobi por un dólar más de lo que costó en noviembre."
+      },
+      {
+        "transactionId": "waiver-20261214-03",
+        "label": "El relevo de Maxey",
+        "reason": "El Rubio recupera al alero que había dejado salir para fichar a Cooper Flagg."
+      }
+    ]
   }
 ],
 
@@ -14717,6 +14896,116 @@ rosterSnapshots: [
         "challenge": "Shockers ganó 248–171 en rebotes y 46–20 en tapones en la semana 6. El equipo necesita competir mejor cerca del aro mientras conserva su ventaja exterior."
       }
     ]
+  },
+  {
+    "date": "2026-12-14",
+    "source": "Planteles e IR de ESPN Fantasy consultados después de los waivers del 14 de diciembre.",
+    "teams": [
+      {
+        "id": "shockers",
+        "roster": [
+          "Shai Gilgeous-Alexander",
+          "Scottie Barnes",
+          "Jayson Tatum",
+          "Bam Adebayo",
+          "Jamal Murray",
+          "Amen Thompson",
+          "Ausar Thompson",
+          "Dyson Daniels",
+          "Donovan Clingan",
+          "Jakob Poeltl",
+          "Cam Spencer",
+          "Fred VanVleet",
+          "Collin Murray-Boyles"
+        ],
+        "ir": null,
+        "leaders": [
+          "Scottie Barnes",
+          "Shai Gilgeous-Alexander",
+          "Jayson Tatum"
+        ],
+        "strength": "Barnes cerró el Clásico Familiar con 105 puntos, 27 rebotes y 24 asistencias. Poeltl y Clingan sumaron otros 54 rebotes entre los dos.",
+        "challenge": "Las pérdidas impidieron la barrida. Tatum entregó diez balones y el equipo acabó con cuatro más que los Hipopótamos."
+      },
+      {
+        "id": "pilsens",
+        "roster": [
+          "Cooper Flagg",
+          "Cedric Coward",
+          "Pascal Siakam",
+          "Moussa Diabate",
+          "Nikola Jokić",
+          "Deni Avdija",
+          "Franz Wagner",
+          "Paul George",
+          "Dylan Harper",
+          "Davion Mitchell",
+          "Jalen Johnson",
+          "P.J. Washington",
+          "Jonathan Kuminga"
+        ],
+        "ir": null,
+        "leaders": [
+          "Nikola Jokić",
+          "Cooper Flagg",
+          "Deni Avdija"
+        ],
+        "strength": "Jokić y Davion Mitchell repartieron 37 asistencias en Santa María. Avdija vuelve para ayudar en la creación y en el rebote.",
+        "challenge": "El domingo se escapó el clásico bajo el aro. Con la salida de Maxey, que convirtió 22 libres en la semana, también habrá que defender el acierto desde la línea."
+      },
+      {
+        "id": "hipopotamos",
+        "roster": [
+          "Zion Williamson",
+          "Keyonte George",
+          "Anthony Davis",
+          "Jabari Smith Jr.",
+          "Victor Wembanyama",
+          "VJ Edgecombe",
+          "Jaden McDaniels",
+          "Stephen Curry",
+          "Christian Braun",
+          "Ace Bailey",
+          "Walker Kessler",
+          "Daniss Jenkins",
+          "Saddiq Bey"
+        ],
+        "ir": "Cade Cunningham",
+        "leaders": [
+          "Victor Wembanyama",
+          "Stephen Curry",
+          "Anthony Davis"
+        ],
+        "strength": "Wembanyama y Davis pusieron 14 tapones en el clásico. Ahora se suma la potencia de Zion bajo el aro y vuelve Curry para abrir la cancha.",
+        "challenge": "Con Cunningham en la reserva de lesionados, Jenkins y Keyonte George tienen que recuperar terreno en asistencias tras el 121–89 a favor de Shockers."
+      },
+      {
+        "id": "pelafustanes",
+        "roster": [
+          "Luka Dončić",
+          "Donovan Mitchell",
+          "Brandon Miller",
+          "Giannis Antetokounmpo",
+          "Alperen Sengun",
+          "Payton Pritchard",
+          "OG Anunoby",
+          "Alex Sarr",
+          "Matas Buzelis",
+          "Bobby Portis",
+          "Malik Monk",
+          "Aaron Wiggins",
+          "Jalen Smith"
+        ],
+        "ir": null,
+        "leaders": [
+          "Luka Dončić",
+          "Donovan Mitchell",
+          "Giannis Antetokounmpo"
+        ],
+        "strength": "Mitchell, Portis, Buzelis y Anunoby encestaron 29 de los 41 triples del equipo en el triunfo sobre Cromwell. Jalen Smith lideró el rebote con 24.",
+        "challenge": "Los 12 robos y el 65,1 % en libres de la última fecha le dejaron poco margen al Chino. Ante Shockers, cada posesión que termine en la línea será una prueba."
+      }
+    ]
   }
 ],
 
@@ -14736,9 +15025,9 @@ teams: [
     ],
     "logo": "./assets/penalolen-shockers.webp",
     "leaders": [
+      "Scottie Barnes",
       "Shai Gilgeous-Alexander",
-      "Jayson Tatum",
-      "Jamal Murray"
+      "Jayson Tatum"
     ],
     "roster": [
       "Shai Gilgeous-Alexander",
@@ -14755,10 +15044,11 @@ teams: [
       "Fred VanVleet",
       "Collin Murray-Boyles"
     ],
-    "strength": "Murray, Gilgeous-Alexander y Tatum sostienen la creación. Ausar Thompson y Dyson Daniels presionan por fuera, con Adebayo, Clingan y Poeltl como opciones interiores.",
-    "challenge": "La rotación que ganó siete categorías ante Mequetrefes anotó solo 527 puntos frente a Cromwell. Spencer le da otra alternativa de pase para repartir esa carga.",
-    "rosterUpdatedDate": "2026-12-09",
-    "rosterReportId": "waivers-2026-11-16-a-12-07"
+    "strength": "Barnes cerró el Clásico Familiar con 105 puntos, 27 rebotes y 24 asistencias. Poeltl y Clingan sumaron otros 54 rebotes entre los dos.",
+    "challenge": "Las pérdidas impidieron la barrida. Tatum entregó diez balones y el equipo acabó con cuatro más que los Hipopótamos.",
+    "rosterUpdatedDate": "2026-12-14",
+    "rosterReportId": "waivers-2026-12-14",
+    "ir": null
   },
   {
     "id": "pilsens",
@@ -14776,7 +15066,7 @@ teams: [
     "leaders": [
       "Nikola Jokić",
       "Cooper Flagg",
-      "Tyrese Maxey"
+      "Deni Avdija"
     ],
     "roster": [
       "Cooper Flagg",
@@ -14784,7 +15074,7 @@ teams: [
       "Pascal Siakam",
       "Moussa Diabate",
       "Nikola Jokić",
-      "Tyrese Maxey",
+      "Deni Avdija",
       "Franz Wagner",
       "Paul George",
       "Dylan Harper",
@@ -14793,10 +15083,11 @@ teams: [
       "P.J. Washington",
       "Jonathan Kuminga"
     ],
-    "strength": "Flagg suma pase y defensa al eje de Jokić y Maxey. Coward y Washington amplían el tiro exterior, con Diabate y Kuminga como alternativas cerca del aro.",
-    "challenge": "Cromwell tenía ventaja en asistencias el domingo y terminó perdiendo esa categoría por una. Los 17 tapones frente a Shockers dejan margen para ganar presencia interior.",
-    "rosterUpdatedDate": "2026-12-09",
-    "rosterReportId": "waivers-2026-11-16-a-12-07"
+    "strength": "Jokić y Davion Mitchell repartieron 37 asistencias en Santa María. Avdija vuelve para ayudar en la creación y en el rebote.",
+    "challenge": "El domingo se escapó el clásico bajo el aro. Con la salida de Maxey, que convirtió 22 libres en la semana, también habrá que defender el acierto desde la línea.",
+    "rosterUpdatedDate": "2026-12-14",
+    "rosterReportId": "waivers-2026-12-14",
+    "ir": null
   },
   {
     "id": "hipopotamos",
@@ -14813,28 +15104,29 @@ teams: [
     "logo": "./assets/los-hipopotamos-chuchetumare.webp?v=2",
     "leaders": [
       "Victor Wembanyama",
-      "Cade Cunningham",
-      "Devin Booker"
+      "Stephen Curry",
+      "Anthony Davis"
     ],
     "roster": [
-      "Cade Cunningham",
+      "Zion Williamson",
       "Keyonte George",
       "Anthony Davis",
       "Jabari Smith Jr.",
       "Victor Wembanyama",
       "VJ Edgecombe",
       "Jaden McDaniels",
-      "Devin Booker",
+      "Stephen Curry",
       "Christian Braun",
       "Ace Bailey",
       "Walker Kessler",
-      "Jrue Holiday",
+      "Daniss Jenkins",
       "Saddiq Bey"
     ],
-    "strength": "Wembanyama, Davis y Kessler anclan el rebote y los tapones. George suma tiro de tres y Edgecombe distribuye desde el perímetro junto a los bases.",
-    "challenge": "Las 108 asistencias contra Mequetrefes quedaron por debajo de las 121 del rival. El equipo busca sostener la creación y cuidar pérdidas con su nueva rotación.",
-    "rosterUpdatedDate": "2026-12-09",
-    "rosterReportId": "waivers-2026-11-16-a-12-07"
+    "strength": "Wembanyama y Davis pusieron 14 tapones en el clásico. Ahora se suma la potencia de Zion bajo el aro y vuelve Curry para abrir la cancha.",
+    "challenge": "Con Cunningham en la reserva de lesionados, Jenkins y Keyonte George tienen que recuperar terreno en asistencias tras el 121–89 a favor de Shockers.",
+    "rosterUpdatedDate": "2026-12-14",
+    "rosterReportId": "waivers-2026-12-14",
+    "ir": "Cade Cunningham"
   },
   {
     "id": "pelafustanes",
@@ -14869,9 +15161,11 @@ teams: [
       "Aaron Wiggins",
       "Jalen Smith"
     ],
-    "strength": "Dončić, Mitchell y Sengun sostienen el volumen ofensivo. Jalen Smith y Aaron Wiggins le dieron 15 triples entre ambos en el empate frente al líder.",
-    "challenge": "Shockers ganó 248–171 en rebotes y 46–20 en tapones en la semana 6. El equipo necesita competir mejor cerca del aro mientras conserva su ventaja exterior.",
-    "rosterUpdatedDate": "2026-12-09"
+    "strength": "Mitchell, Portis, Buzelis y Anunoby encestaron 29 de los 41 triples del equipo en el triunfo sobre Cromwell. Jalen Smith lideró el rebote con 24.",
+    "challenge": "Los 12 robos y el 65,1 % en libres de la última fecha le dejaron poco margen al Chino. Ante Shockers, cada posesión que termine en la línea será una prueba.",
+    "rosterUpdatedDate": "2026-12-14",
+    "ir": null,
+    "rosterReportId": "waivers-2026-12-14"
   }
 ],
 
@@ -15591,6 +15885,355 @@ draft: {
 
 /* Publicaciones ------------------------------------------------------------- */
 posts: [
+{
+  "id": "cierre-semana-8-barnes-y-la-remontada-del-chino",
+  "date": "2026-12-14",
+  "category": "Crónicas",
+  "readingMinutes": 3,
+  "title": "El Pato le quitó la punta a Tobi y el Chino dio vuelta Santa María",
+  "excerpt": "Scottie Barnes metió 105 puntos en el 8–1 de los Shockers sobre los Hipopótamos. En el otro clásico, Cromwell anotó 95 puntos más que Mequetrefes y perdió 5–4. El domingo se le escapó el rebote.",
+  "teams": [
+    "shockers",
+    "hipopotamos",
+    "pelafustanes",
+    "pilsens"
+  ],
+  "sources": [
+    {
+      "title": "ESPN Fantasy · Corte del domingo 13",
+      "url": "./assets/cortes/espn/20261213T194538.254Z.json"
+    },
+    {
+      "title": "ESPN Fantasy · Cierre oficial",
+      "url": "./assets/cortes/espn/20261214T220201.862Z.json"
+    },
+    {
+      "title": "Planilla del Clásico Familiar",
+      "url": "https://fantasy.espn.com/basketball/boxscore?leagueId=732964684&matchupPeriodId=8&scoringPeriodId=55&seasonId=2027&teamId=4&view=matchup"
+    },
+    {
+      "title": "Planilla del Santa María",
+      "url": "https://fantasy.espn.com/basketball/boxscore?leagueId=732964684&matchupPeriodId=8&scoringPeriodId=55&seasonId=2027&teamId=2&view=matchup"
+    },
+    {
+      "title": "NBA · Houston en Chicago",
+      "url": "https://www.nba.com/game/hou-vs-chi-0022600352/box-score"
+    },
+    {
+      "title": "NBA · Clippers en San Antonio",
+      "url": "https://statsdmz.nba.com/pdfs/20261213/20261213_LACSAS.pdf"
+    },
+    {
+      "title": "NBA · Detroit en Indiana",
+      "url": "https://statsdmz.nba.com/pdfs/20261213/20261213_DETIND.pdf"
+    }
+  ],
+  "fantasySnapshot": {
+    "week": 8,
+    "weekLabel": "Semana 8",
+    "start": "2026-12-07",
+    "end": "2026-12-13",
+    "updatedAt": "2026-12-14T22:02:01.862Z",
+    "sourceSnapshot": "./assets/cortes/espn/20261214T220201.862Z.json",
+    "matchups": [
+      {
+        "id": "w8-m1",
+        "teams": [
+          "shockers",
+          "hipopotamos"
+        ],
+        "status": "final",
+        "stats": {
+          "shockers": {
+            "fgp": 0.50374065,
+            "ftp": 0.81034483,
+            "tpm": 39,
+            "reb": 210,
+            "ast": 121,
+            "stl": 41,
+            "blk": 25,
+            "to": 52,
+            "pts": 537
+          },
+          "hipopotamos": {
+            "fgp": 0.44649446,
+            "ftp": 0.74698795,
+            "tpm": 31,
+            "reb": 128,
+            "ast": 89,
+            "stl": 32,
+            "blk": 21,
+            "to": 48,
+            "pts": 335
+          }
+        },
+        "updatedAt": "2026-12-14T22:02:01.862Z",
+        "sourceMode": "espn",
+        "source": "Totales semanales oficiales de ESPN Fantasy, obtenidos mediante su API de lectura.",
+        "sourceUrl": "https://fantasy.espn.com/basketball/boxscore?leagueId=732964684&matchupPeriodId=8&seasonId=2027&teamId=1",
+        "sourceSnapshot": "./assets/cortes/espn/20261214T220201.862Z.json"
+      },
+      {
+        "id": "w8-m2",
+        "teams": [
+          "pelafustanes",
+          "pilsens"
+        ],
+        "status": "final",
+        "stats": {
+          "pelafustanes": {
+            "fgp": 0.47307692,
+            "ftp": 0.65116279,
+            "tpm": 41,
+            "reb": 138,
+            "ast": 73,
+            "stl": 12,
+            "blk": 21,
+            "to": 56,
+            "pts": 315
+          },
+          "pilsens": {
+            "fgp": 0.4620462,
+            "ftp": 0.85714286,
+            "tpm": 34,
+            "reb": 125,
+            "ast": 106,
+            "stl": 27,
+            "blk": 15,
+            "to": 61,
+            "pts": 410
+          }
+        },
+        "updatedAt": "2026-12-14T22:02:01.862Z",
+        "sourceMode": "espn",
+        "source": "Totales semanales oficiales de ESPN Fantasy, obtenidos mediante su API de lectura.",
+        "sourceUrl": "https://fantasy.espn.com/basketball/boxscore?leagueId=732964684&matchupPeriodId=8&seasonId=2027&teamId=3",
+        "sourceSnapshot": "./assets/cortes/espn/20261214T220201.862Z.json"
+      }
+    ]
+  },
+  "source": "Semana 8 de Papafritas League, del 7 al 13 de diciembre. Las cifras semanales corresponden a los jugadores que sumaron para cada equipo en ESPN Fantasy.",
+  "body": [
+    [
+      "p",
+      "El miércoles, el Pato se ofreció a escribir el titular del Clásico Familiar. El Chino pidió que le dejaran un espacio al pie del acta de Santa María para firmar el domingo. La redacción acogió las dos solicitudes. El Rubio acaba de pedir una copia del acta antes de la firma."
+    ],
+    [
+      "h2",
+      "Barnes le cambió la chapa a la casa del líder"
+    ],
+    [
+      "matchup-cut",
+      "w8-m1"
+    ],
+    [
+      "p",
+      "Cristóbal Uribe llegó con cinco categorías de ventaja sobre su hermano y se fue tres por detrás. Peñalolén Shockers amaneció primero con récord de 40–30–2. Los Hipopótamos quedaron segundos, con 37–33–2. En seis días, el Pato le dio vuelta la tabla al Tobi."
+    ],
+    [
+      "p",
+      "Scottie Barnes hizo de todo. A sus 105 puntos les agregó 27 rebotes y 24 asistencias. Jayson Tatum clavó doce triples y Cam Spencer, a quien el Pato recogió gratis el lunes anterior, aportó 40 puntos, seis triples y 14 asistencias con apenas tres pérdidas. El refuerzo de $0 terminó repartiendo más juego que Shai Gilgeous-Alexander y Jamal Murray por separado."
+    ],
+    [
+      "p",
+      "El domingo todavía había una pelea en el aro. Iban 18–18 en tapones y Victor Wembanyama le hizo 46 puntos a los Clippers, con 15 rebotes y tres tapas. Pero Ausar Thompson puso cinco ese mismo día contra Indiana. Shockers se llevó los tapones 25–21 y ganó los rebotes por 82. Hasta los 81 puntos semanales de Wemby se hicieron pocos."
+    ],
+    [
+      "p",
+      "Tobi evitó la barrida al perder cuatro balones menos, 48 contra 52. En el parte de prensa de los Hipopótamos, el departamento de comunicaciones resolvió destacar el cuidado de la pelota. El Pato pidió que explicaran también quién se había llevado la pelota, los dos aros y la punta."
+    ],
+    [
+      "sources",
+      [
+        0,
+        1,
+        2,
+        5,
+        6
+      ]
+    ],
+    [
+      "h2",
+      "El Chino encontró el quinto punto en Chicago"
+    ],
+    [
+      "matchup-cut",
+      "w8-m2"
+    ],
+    [
+      "p",
+      "A Diego Álvarez le bastaba con conservar los rebotes. En el corte del domingo, Cromwell ganaba 5–4 y mandaba 120–111 bajo los tableros. El Chino necesitaba ayuda de Chicago y de Houston. Tuvo la fortuna de que jugaban entre ellos."
+    ],
+    [
+      "p",
+      "Jalen Smith bajó diez rebotes y Matas Buzelis otros ocho para los Bulls. Al otro lado, Alperen Şengün recogió ocho más para los Rockets. Los 26 fueron a la misma cuenta en Papafritas. Mequetrefes terminó arriba 138–125 y le arrebató a Cromwell la única categoría que cambió de dueño desde aquel corte."
+    ],
+    [
+      "p",
+      "Donovan Mitchell sostuvo la remontada durante la semana con 58 puntos y ocho triples. Alex Sarr puso siete tapones. Y OG Anunoby dejó la rareza del clásico. En 26 minutos convirtió siete tiros de campo, todos de tres. Esos siete triples fueron exactamente la diferencia entre el 41 del Chino y el 34 del Rubio."
+    ],
+    [
+      "p",
+      "Cromwell ganó 410–315 en puntos y 106–73 en asistencias. Pascal Siakam anotó 61, pero Paul George se quedó en nueve con tres aciertos en quince intentos. Mequetrefes le ganó el porcentaje de campo por apenas 1,1 puntos porcentuales."
+    ],
+    [
+      "p",
+      "El Rubio llegó a la junta con el 410–315 impreso en grande. El Chino le dio vuelta la hoja, escribió 5–4 y firmó donde había pedido."
+    ],
+    [
+      "sources",
+      [
+        0,
+        1,
+        3,
+        4
+      ]
+    ]
+  ]
+},
+{
+  "id": "mercado-zion-curry-avdija-jenkins",
+  "date": "2026-12-14",
+  "category": "Trades",
+  "readingMinutes": 3,
+  "title": "Tobi triplicó la oferta del Rubio por Zion y repatrió a Curry",
+  "excerpt": "Los Hipopótamos reaccionaron al 1–8 con tres fichajes por $8. Cromwell dejó partir a Tyrese Maxey para recuperar a Deni Avdija. Los dos equipos que se pelearon a Zion Williamson se enfrentan esta semana.",
+  "teams": [
+    "hipopotamos",
+    "pilsens",
+    "shockers",
+    "pelafustanes"
+  ],
+  "transactionReportId": "waivers-2026-12-14",
+  "image": {
+    "src": "./assets/editorial/waivers-zion-avdija-2026-12-14.webp",
+    "small": "./assets/editorial/waivers-zion-avdija-2026-12-14-640.webp",
+    "width": 1280,
+    "height": 720,
+    "alt": "Zion Williamson y Deni Avdija frente a frente, con las pujas de $3 y $1 por Zion en las tribunas.",
+    "caption": "Las dos ofertas por Zion Williamson, $3 de los Hipopótamos y $1 de Cromwell. El Rubio fichó a Deni Avdija por $2. Ilustración editorial."
+  },
+  "sources": [
+    {
+      "title": "ESPN Fantasy · Ofertas del 14 de diciembre",
+      "url": "https://fantasy.espn.com/basketball/league/offerreport?leagueId=732964684&seasonId=2027&waiverDate=20261214"
+    },
+    {
+      "title": "ESPN Fantasy · Planteles",
+      "url": "https://fantasy.espn.com/basketball/league/rosters?leagueId=732964684"
+    },
+    {
+      "title": "Archivo · La primera llegada de Curry",
+      "url": "#nota/waivers-9-noviembre-curry-hipopotamos"
+    },
+    {
+      "title": "Archivo · Los movimientos de noviembre y diciembre",
+      "url": "#nota/waivers-flagg-murray-davis-noviembre-diciembre"
+    },
+    {
+      "title": "NBA · Golden State en Cleveland",
+      "url": "https://statsdmz.nba.com/pdfs/20261212/20261212_GSWCLE.pdf"
+    },
+    {
+      "title": "NBA · Detroit en Indiana",
+      "url": "https://statsdmz.nba.com/pdfs/20261213/20261213_DETIND.pdf"
+    },
+    {
+      "title": "NBA · Atlanta en Portland",
+      "url": "https://statsdmz.nba.com/pdfs/20261212/20261212_ATLPOR.pdf"
+    }
+  ],
+  "source": "Mercado de Papafritas League del 14 de diciembre. Los montos corresponden al presupuesto de agentes libres de ESPN Fantasy. Las actuaciones NBA previas a los fichajes no suman para sus nuevos equipos.",
+  "body": [
+    [
+      "p",
+      "El primer cruce de la semana entre Cristóbal Uribe y Diego Álvarez se resolvió el lunes a las cinco de la tarde. El Rubio puso un dólar por Zion Williamson. Tobi puso tres. La diferencia que separó a Cromwell de su refuerzo estrella fue exactamente lo que terminó pagando por Deni Avdija."
+    ],
+    [
+      "h2",
+      "Zion se quedó con la llave que dejó Cade"
+    ],
+    [
+      "p",
+      "Hubo un hombre que respiró tranquilo en el camarín de los Hipopótamos. Saddiq Bey alcanzó a guardar las zapatillas en el bolso antes de que le avisaran que seguía en el plantel. El traslado de Cade Cunningham a la reserva de lesionados abrió una plaza para Zion. Nadie tuvo que salir por él."
+    ],
+    [
+      "p",
+      "Después de perder los rebotes 210–128 en el Clásico Familiar, Tobi juntó a Williamson con Victor Wembanyama y Anthony Davis. En la primera práctica, el preparador físico tiró la pelota contra el tablero y pidió que fueran los tres. El segundo ejercicio se trasladó a la cancha del lado."
+    ],
+    [
+      "h2",
+      "El casillero de Curry ya tiene velcro"
+    ],
+    [
+      "p",
+      "El 9 de noviembre, Tobi pagó $2 por Stephen Curry y cortó a Avdija. Siete días después dejó ir al tirador para traer a Davis. Este lunes pagó $3 por recuperarlo y le tocó salir a Devin Booker, que se despidió con dos triples en toda la serie frente a Shockers. Curry metió tres el sábado en Cleveland."
+    ],
+    [
+      "p",
+      "Esta vez el utilero se negó a volver a atornillar la placa con el apellido. La directiva le aseguró que el proyecto deportivo era de largo plazo. El hombre pidió que se lo confirmaran el próximo lunes."
+    ],
+    [
+      "sources",
+      [
+        2,
+        3,
+        4
+      ]
+    ],
+    [
+      "h2",
+      "La bienvenida le correspondió a Cooper Flagg"
+    ],
+    [
+      "p",
+      "En Cromwell, Avdija reconoció de inmediato el pasillo. El Rubio había pagado $5 por él el 16 de noviembre y lo había cortado una semana después para fichar a Flagg. Por esas delicadezas del protocolo, a Cooper le tocó entregarle la camiseta en la presentación del regreso. Deni quiso saber cuánto duraba el arriendo esta vez."
+    ],
+    [
+      "p",
+      "El costo deportivo de la operación lo pagó Maxey. Se fue después de convertir 45 de sus últimos 49 libres en dos series. El sábado, ante Atlanta, Avdija firmó 25 puntos, 11 asistencias y ocho rebotes. Después de perder el Santa María bajo su propio tablero, al Rubio le interesaba especialmente esa última cifra."
+    ],
+    [
+      "sources",
+      [
+        3,
+        6
+      ]
+    ],
+    [
+      "h2",
+      "El Pato dejó una encomienda para su hermano"
+    ],
+    [
+      "p",
+      "El 7 de diciembre, los Shockers soltaron a Daniss Jenkins para contratar a Cam Spencer por $0. Spencer le puso 40 puntos a Tobi en el clásico. Una semana después, Tobi pagó $2 por el jugador que el Pato había dejado libre. En Peñalolén solicitaron que la operación se contabilizara como asistencia de familia."
+    ],
+    [
+      "p",
+      "Jenkins viene de anotar 23 puntos con cinco triples ante Indiana. Entra por Jrue Holiday y completa las tres altas de los Hipopótamos. Por ese límite quedaron fuera las ofertas por Darius Acuff Jr. e Isaiah Joe. Ni los Shockers ni Mequetrefes presentaron ofertas en esta tanda."
+    ],
+    [
+      "sources",
+      [
+        0,
+        1,
+        5
+      ]
+    ],
+    [
+      "transaction-table",
+      "waivers-2026-12-14"
+    ],
+    [
+      "offers-table",
+      "waivers-2026-12-14"
+    ],
+    [
+      "p",
+      "El Chino y el Pato, los dos que ganaron el domingo, miraron el remate sin sacar la billetera. Ahora se enfrentan entre ellos. En la otra cancha, al Rubio le toca averiguar cuánto daño puede hacerle el hombre por el que le faltaron dos dólares."
+    ]
+  ]
+},
 {
   "id": "vuelve-papafritas-semana-8-clasicos",
   "date": "2026-12-09",
