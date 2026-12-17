@@ -1,0 +1,100 @@
+{
+  "leagueId": 732964684,
+  "seasonId": 2027,
+  "matchupPeriodId": 9,
+  "start": "2026-12-14",
+  "end": "2026-12-20",
+  "capturedAt": "2026-12-17T11:29:35.189Z",
+  "status": "partial",
+  "retrieval": "espn-fantasy-api",
+  "matchups": [
+    {
+      "teams": [
+        {
+          "espnId": 3,
+          "name": "Mequetrefes",
+          "score": [
+            4,
+            5,
+            0
+          ],
+          "stats": {
+            "fgp": 0.44578313,
+            "ftp": 0.7260274,
+            "tpm": 36,
+            "reb": 124,
+            "ast": 67,
+            "stl": 17,
+            "blk": 16,
+            "to": 32,
+            "pts": 311
+          }
+        },
+        {
+          "espnId": 1,
+          "name": "Penalolen Shockers",
+          "score": [
+            5,
+            4,
+            0
+          ],
+          "stats": {
+            "fgp": 0.52155172,
+            "ftp": 0.78,
+            "tpm": 24,
+            "reb": 113,
+            "ast": 83,
+            "stl": 23,
+            "blk": 9,
+            "to": 37,
+            "pts": 344
+          }
+        }
+      ]
+    },
+    {
+      "teams": [
+        {
+          "espnId": 4,
+          "name": "Los Hipopotamos Chuchetumare",
+          "score": [
+            7,
+            2,
+            0
+          ],
+          "stats": {
+            "fgp": 0.50331126,
+            "ftp": 0.83516484,
+            "tpm": 39,
+            "reb": 157,
+            "ast": 65,
+            "stl": 11,
+            "blk": 27,
+            "to": 39,
+            "pts": 419
+          }
+        },
+        {
+          "espnId": 2,
+          "name": "Cromwell Pilsens",
+          "score": [
+            2,
+            7,
+            0
+          ],
+          "stats": {
+            "fgp": 0.4826087,
+            "ftp": 0.7755102,
+            "tpm": 24,
+            "reb": 98,
+            "ast": 91,
+            "stl": 17,
+            "blk": 10,
+            "to": 44,
+            "pts": 322
+          }
+        }
+      ]
+    }
+  ]
+}
