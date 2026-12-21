@@ -15969,6 +15969,39 @@ draft: {
 /* Publicaciones ------------------------------------------------------------- */
 posts: [
 {
+  "id": "semana-9-la-punta-se-pelea-en-la-sobremesa",
+  "date": "2026-12-21",
+  "category": "Crónicas",
+  "readingMinutes": 1,
+  "title": "La punta se pelea en la sobremesa",
+  "excerpt": "Una semana después de comerse un 8–1 en el clásico familiar, los Hipopótamos le ganaron 7–1–1 a Cromwell con 800 puntos y 52 tapones.",
+  "teams": [
+    "hipopotamos",
+    "pilsens",
+    "shockers",
+    "pelafustanes"
+  ],
+  "sources": [
+    {
+      "title": "ESPN Fantasy · Cierre oficial de la semana 9",
+      "url": "./assets/cortes/espn/20261221T124308.597Z.json"
+    }
+  ],
+  "body": [
+    [
+      "p",
+      "El Pato no aflojó: sus Shockers se llevaron un 6–2–1 ante Mequetrefes con 73 robos. Los Shockers siguen arriba, pero el Tobi ya está a una sola categoría ganada: 45 contra 44."
+    ],
+    [
+      "sources",
+      [
+        0
+      ]
+    ]
+  ],
+  "source": "Fuente: resultados finales de ESPN Fantasy, semana 9."
+},
+{
   "id": "cierre-semana-8-barnes-y-la-remontada-del-chino",
   "date": "2026-12-14",
   "category": "Crónicas",
