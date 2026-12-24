@@ -1,0 +1,100 @@
+{
+  "leagueId": 732964684,
+  "seasonId": 2027,
+  "matchupPeriodId": 10,
+  "start": "2026-12-21",
+  "end": "2026-12-27",
+  "capturedAt": "2026-12-24T12:10:59.408Z",
+  "status": "partial",
+  "retrieval": "espn-fantasy-api",
+  "matchups": [
+    {
+      "teams": [
+        {
+          "espnId": 1,
+          "name": "Penalolen Shockers",
+          "score": [
+            5,
+            4,
+            0
+          ],
+          "stats": {
+            "fgp": 0.49765258,
+            "ftp": 0.76315789,
+            "tpm": 28,
+            "reb": 103,
+            "ast": 82,
+            "stl": 32,
+            "blk": 18,
+            "to": 44,
+            "pts": 298
+          }
+        },
+        {
+          "espnId": 2,
+          "name": "Cromwell Pilsens",
+          "score": [
+            4,
+            5,
+            0
+          ],
+          "stats": {
+            "fgp": 0.46415094,
+            "ftp": 0.76106195,
+            "tpm": 32,
+            "reb": 117,
+            "ast": 109,
+            "stl": 19,
+            "blk": 10,
+            "to": 51,
+            "pts": 364
+          }
+        }
+      ]
+    },
+    {
+      "teams": [
+        {
+          "espnId": 4,
+          "name": "Los Hipopotamos Chuchetumare",
+          "score": [
+            5,
+            4,
+            0
+          ],
+          "stats": {
+            "fgp": 0.46258503,
+            "ftp": 0.81818182,
+            "tpm": 21,
+            "reb": 90,
+            "ast": 42,
+            "stl": 15,
+            "blk": 12,
+            "to": 24,
+            "pts": 193
+          }
+        },
+        {
+          "espnId": 3,
+          "name": "Mequetrefes",
+          "score": [
+            4,
+            5,
+            0
+          ],
+          "stats": {
+            "fgp": 0.47222222,
+            "ftp": 0.79310345,
+            "tpm": 40,
+            "reb": 86,
+            "ast": 68,
+            "stl": 13,
+            "blk": 9,
+            "to": 40,
+            "pts": 324
+          }
+        }
+      ]
+    }
+  ]
+}

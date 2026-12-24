@@ -15933,33 +15933,33 @@ schedule: [
         "status": "partial",
         "stats": {
           "shockers": {
-            "fgp": 0.51456311,
-            "ftp": 0.74468085,
-            "tpm": 8,
-            "reb": 45,
-            "ast": 34,
-            "stl": 14,
-            "blk": 10,
-            "to": 17,
-            "pts": 149
+            "fgp": 0.49765258,
+            "ftp": 0.76315789,
+            "tpm": 28,
+            "reb": 103,
+            "ast": 82,
+            "stl": 32,
+            "blk": 18,
+            "to": 44,
+            "pts": 298
           },
           "pilsens": {
-            "fgp": 0.46153846,
-            "ftp": 0.69230769,
-            "tpm": 13,
-            "reb": 57,
-            "ast": 56,
-            "stl": 8,
-            "blk": 4,
-            "to": 24,
-            "pts": 148
+            "fgp": 0.46415094,
+            "ftp": 0.76106195,
+            "tpm": 32,
+            "reb": 117,
+            "ast": 109,
+            "stl": 19,
+            "blk": 10,
+            "to": 51,
+            "pts": 364
           }
         },
-        "updatedAt": "2026-12-23T12:01:30.254Z",
+        "updatedAt": "2026-12-24T12:10:59.408Z",
         "sourceMode": "espn",
         "source": "Totales semanales oficiales de ESPN Fantasy, obtenidos mediante su API de lectura.",
         "sourceUrl": "https://fantasy.espn.com/basketball/boxscore?leagueId=732964684&matchupPeriodId=10&seasonId=2027&teamId=1",
-        "sourceSnapshot": "./assets/cortes/espn/20261223T120130.254Z.json"
+        "sourceSnapshot": "./assets/cortes/espn/20261224T121059.408Z.json"
       },
       {
         "id": "w10-m2",
@@ -15970,33 +15970,33 @@ schedule: [
         "status": "partial",
         "stats": {
           "hipopotamos": {
-            "fgp": 0.57627119,
-            "ftp": 0.8125,
-            "tpm": 10,
-            "reb": 56,
-            "ast": 12,
-            "stl": 6,
-            "blk": 8,
-            "to": 12,
-            "pts": 91
+            "fgp": 0.46258503,
+            "ftp": 0.81818182,
+            "tpm": 21,
+            "reb": 90,
+            "ast": 42,
+            "stl": 15,
+            "blk": 12,
+            "to": 24,
+            "pts": 193
           },
           "pelafustanes": {
-            "fgp": 0.42537313,
-            "ftp": 0.73333333,
-            "tpm": 20,
-            "reb": 47,
-            "ast": 34,
-            "stl": 2,
-            "blk": 4,
-            "to": 17,
-            "pts": 156
+            "fgp": 0.47222222,
+            "ftp": 0.79310345,
+            "tpm": 40,
+            "reb": 86,
+            "ast": 68,
+            "stl": 13,
+            "blk": 9,
+            "to": 40,
+            "pts": 324
           }
         },
-        "updatedAt": "2026-12-23T12:01:30.254Z",
+        "updatedAt": "2026-12-24T12:10:59.408Z",
         "sourceMode": "espn",
         "source": "Totales semanales oficiales de ESPN Fantasy, obtenidos mediante su API de lectura.",
         "sourceUrl": "https://fantasy.espn.com/basketball/boxscore?leagueId=732964684&matchupPeriodId=10&seasonId=2027&teamId=4",
-        "sourceSnapshot": "./assets/cortes/espn/20261223T120130.254Z.json"
+        "sourceSnapshot": "./assets/cortes/espn/20261224T121059.408Z.json"
       }
     ]
   }
